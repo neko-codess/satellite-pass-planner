@@ -1,0 +1,12 @@
+version: v2
+managed:
+  enabled: false
+plugins:
+  # Remote plugins run on the Buf Schema Registry, so nobody needs to
+  # install protoc-gen-go locally to regenerate code.
+  - remote: buf.build/protocolbuffers/go
+    out: gen/go
+    opt: paths=source_relative
+  - remote: buf.build/grpc/go
+    out: gen/go
+    opt: paths=source_relative

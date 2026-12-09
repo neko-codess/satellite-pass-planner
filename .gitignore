@@ -1,0 +1,20 @@
+# Go
+/bin/
+*.test
+*.out
+
+# Node / web
+node_modules/
+web/dist/
+web/playwright-report/
+web/test-results/
+
+# Python
+tools/reference/.venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.env

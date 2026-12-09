@@ -1,0 +1,102 @@
+syntax = "proto3";
+
+// The contract between the API service and the orbit service.
+// The orbit service is stateless: every request carries the TLEs and
+// ground points it needs, so any instance can answer any request.
+package orbit.v1;
+
+import "google/protobuf/timestamp.proto";
+
+option go_package = "github.com/neko-codess/satellite-pass-planner/gen/go/orbit/v1;orbitv1";
+
+// A Two-Line Element set: the orbit of one satellite at one moment (the epoch).
+message Tle {
+  string name = 1;
+  string line1 = 2;
+  string line2 = 3;
+}
+
+// A fixed point on the Earth: a ground station or an imaging target.
+message GroundPoint {
+  string id = 1;
+  double lat_deg = 2;
+  double lon_deg = 3;
+  double alt_m = 4;
+}
+
+message TimeWindow {
+  google.protobuf.Timestamp start = 1;
+  google.protobuf.Timestamp end = 2;
+}
+
+// One sample of a ground track: the point directly below the satellite.
+message TrackPoint {
+  google.protobuf.Timestamp time = 1;
+  double lat_deg = 2;
+  double lon_deg = 3; // normalised to [-180, 180)
+  double alt_km = 4;
+}
+
+message Track {
+  string satellite = 1;
+  repeated TrackPoint points = 2;
+}
+
+// A contact between one satellite and one ground station.
+message Pass {
+  string satellite = 1;
+  string station_id = 2;
+  google.protobuf.Timestamp aos = 3; // acquisition of signal (rises above min elevation)
+  google.protobuf.Timestamp los = 4; // loss of signal (drops below min elevation)
+  google.protobuf.Timestamp max_elevation_time = 5;
+  double max_elevation_deg = 6;
+  bool clipped_start = 7; // pass was already in progress at window start
+  bool clipped_end = 8;   // pass was still in progress at window end
+}
+
+// A period when one satellite can image one target.
+message AccessWindow {
+  string satellite = 1;
+  string target_id = 2;
+  google.protobuf.Timestamp start = 3;
+  google.protobuf.Timestamp end = 4;
+  double min_off_nadir_deg = 5;
+  string look_side = 6; // "left" | "right"
+  bool ascending = 7;
+}
+
+message ComputeTracksRequest {
+  repeated Tle tles = 1;
+  TimeWindow window = 2;
+  int32 step_seconds = 3;
+}
+message ComputeTracksResponse {
+  repeated Track tracks = 1;
+}
+
+message FindPassesRequest {
+  repeated Tle tles = 1;
+  repeated GroundPoint stations = 2;
+  TimeWindow window = 3;
+  double min_elevation_deg = 4;
+}
+message FindPassesResponse {
+  repeated Pass passes = 1;
+}
+
+message FindAccessRequest {
+  repeated Tle tles = 1;
+  repeated GroundPoint targets = 2;
+  TimeWindow window = 3;
+  double min_off_nadir_deg = 4;
+  double max_off_nadir_deg = 5;
+}
+message FindAccessResponse {
+  repeated AccessWindow windows = 1;
+}
+
+service OrbitService {
+  rpc ComputeTracks(ComputeTracksRequest) returns (ComputeTracksResponse);
+  rpc FindPasses(FindPassesRequest) returns (FindPassesResponse);
+  rpc FindAccess(FindAccessRequest) returns (FindAccessResponse);
+}

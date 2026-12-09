@@ -1,0 +1,49 @@
+# Design decisions
+
+Short records of non-obvious choices: what, why, and what else was considered.
+
+---
+
+## 1. Two services: API and Orbit
+
+**What:** An API service (REST for the browser, owns data) and an orbit service (gRPC, pure computation).
+
+**Why:** Orbit maths is CPU-heavy and stateless; the API is I/O-heavy and owns state. They scale differently and the orbit service can be reused by other clients. The split also gives a natural place for gRPC.
+
+**Trade-off:** More moving parts (two deploys, network hop, proto contract) than a small app strictly needs. A single service with an in-process `Propagator` would be simpler and is what I'd ship if this were a one-person internal tool.
+
+---
+
+## 2. One Go module for the whole repo
+
+**What:** A single `go.mod` at the root, shared by both services and the generated code.
+
+**Why:** Both services import the same generated proto package. One module means no `replace` directives and one dependency list.
+
+**Alternatives:** One module per service (cleaner independent versioning, but extra wiring for shared generated code). Worth it only when services are owned by different teams.
+
+---
+
+## 3. Generated proto code is committed
+
+**What:** `gen/go/` is in git. Code is generated with `buf` using remote plugins.
+
+**Why:** Anyone can `go build` without installing buf or protoc plugins. CI does not need code generation. Remote plugins mean no local `protoc-gen-go` version drift.
+
+**Alternatives:** Generate in CI (smaller diff, but every contributor needs the toolchain).
+
+---
+
+## 4. Stateless orbit requests carry their own TLEs
+
+**What:** Each gRPC request includes the TLEs and ground points, instead of the orbit service looking them up.
+
+**Why:** The orbit service has no database, so any instance can answer any request and it scales to zero cleanly on Cloud Run. Payloads are small (a TLE is ~140 bytes).
+
+---
+
+## 5. Clipped-pass flags in the proto
+
+**What:** `Pass` has `clipped_start` / `clipped_end` booleans (not in the original sketch).
+
+**Why:** A pass in progress at the window edge has a fake AOS or LOS. The UI and planner must know that the time shown is the window edge, not a real rise or set.
