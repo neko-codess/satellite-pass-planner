@@ -47,3 +47,20 @@ Short records of non-obvious choices: what, why, and what else was considered.
 **What:** `Pass` has `clipped_start` / `clipped_end` booleans (not in the original sketch).
 
 **Why:** A pass in progress at the window edge has a fake AOS or LOS. The UI and planner must know that the time shown is the window edge, not a real rise or set.
+
+---
+
+## 6. SGP4 library: akhenakh/sgp4 instead of joshuaferrara/go-satellite
+
+**What:** The propagation adapter uses `github.com/akhenakh/sgp4`. The spec originally suggested `go-satellite`.
+
+**Why:** Reading go-satellite's source showed three problems for a server:
+1. It calls `log.Fatal` on a malformed TLE, which would kill the whole orbit service on one bad request.
+2. Its time inputs are whole seconds, and it truncates the TLE epoch to whole seconds. Up to 1 s of timing error is up to ~7.5 km along the track for a LEO satellite.
+3. Its `LatLongDeg` maps 190° to 170° instead of -170° (wrong longitude normalisation).
+
+akhenakh/sgp4 returns errors instead of exiting, takes `time.Time` with nanoseconds, validates TLE checksums, and includes Vallado verification tests. Apache-2.0 licence.
+
+**Trade-offs:** It only supports near-Earth SGP4, not deep-space SDP4 (orbits over 225 minutes, such as GEO). That's fine for the LEO demo satellites, and `Load` rejects deep-space TLEs with a clear error. It re-initialises SGP4 on every propagation call, which is slower. That's acceptable for now and can be optimised if the benchmark shows it matters. The library is a recent AI-assisted port, so its accuracy is **not trusted on its own**: the golden tests against skyfield are the proof.
+
+**Containment:** Only `services/orbit/internal/propagation` imports the library. The use cases depend on the `usecase.Propagator` interface, so swapping libraries again touches one package.

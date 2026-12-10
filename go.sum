@@ -1,3 +1,5 @@
+github.com/akhenakh/sgp4 v1.0.5 h1:Du1MGM0Vmtd6CoNBlMjEa/Iq5fAG+Rxui80Y0vy+fNI=
+github.com/akhenakh/sgp4 v1.0.5/go.mod h1:JfAepWD223Cel6uRpzYdip/xijWZ2FT457YFLWy8Md4=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
