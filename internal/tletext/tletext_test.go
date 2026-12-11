@@ -3,6 +3,7 @@ package tletext
 import (
 	"strings"
 	"testing"
+	"time"
 )
 
 const iss = `ISS (ZARYA)
@@ -52,4 +53,25 @@ func TestChecksum_MinusCountsAsOne(t *testing.T) {
 	if got := Checksum(line); got != 1 {
 		t.Errorf("checksum = %d, want 1", got)
 	}
+}
+
+func TestEpoch(t *testing.T) {
+	got, err := mustParse(t, iss).Epoch()
+	if err != nil {
+		t.Fatal(err)
+	}
+	// Day 344.55044189 of 2026 = 10 December, 13:12:38.2 UTC.
+	want := time.Date(2026, 12, 10, 13, 12, 38, 179_000_000, time.UTC)
+	if d := got.Sub(want).Abs(); d > time.Millisecond {
+		t.Errorf("Epoch = %s, want %s", got, want)
+	}
+}
+
+func mustParse(t *testing.T, s string) TLE {
+	t.Helper()
+	tl, err := Parse(s)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return tl[0]
 }

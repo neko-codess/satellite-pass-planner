@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"strconv"
 	"strings"
+	"time"
 )
 
 // TLE is one parsed element set. Name may be empty for 2-line input.
@@ -91,4 +92,24 @@ func Checksum(line string) int {
 		}
 	}
 	return sum % 10
+}
+
+// Epoch returns the moment the TLE describes, from line 1 columns 19-32:
+// a 2-digit year (57-99 = 19xx, 00-56 = 20xx) and a day of the year with
+// a fraction (day 1.5 = 1 January, 12:00 UTC).
+func (t TLE) Epoch() (time.Time, error) {
+	yy, err := strconv.Atoi(strings.TrimSpace(t.Line1[18:20]))
+	if err != nil {
+		return time.Time{}, fmt.Errorf("epoch year: %w", err)
+	}
+	day, err := strconv.ParseFloat(strings.TrimSpace(t.Line1[20:32]), 64)
+	if err != nil {
+		return time.Time{}, fmt.Errorf("epoch day: %w", err)
+	}
+	year := 2000 + yy
+	if yy >= 57 {
+		year = 1900 + yy
+	}
+	start := time.Date(year, 1, 1, 0, 0, 0, 0, time.UTC)
+	return start.Add(time.Duration((day - 1) * 24 * float64(time.Hour))).Round(time.Millisecond), nil
 }
