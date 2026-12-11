@@ -34,4 +34,9 @@ type Satellite interface {
 	// LookAngles is where the satellite appears in the sky from the
 	// given ground point at time t. The pass finder uses ElevationDeg.
 	LookAngles(t time.Time, from domain.GroundPoint) (domain.LookAngles, error)
+
+	// ECEF is the satellite's position (km) and velocity relative to the
+	// rotating Earth (km/s), both in the Earth-fixed frame. Access windows
+	// use it for off-nadir angle, look side and ascending/descending.
+	ECEF(t time.Time) (pos, vel domain.Vec3, err error)
 }

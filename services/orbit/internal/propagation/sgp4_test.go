@@ -147,3 +147,57 @@ func TestLookAngles_StationOnOtherSideOfEarth(t *testing.T) {
 		t.Errorf("elevation %.1f deg, want about -90 (straight down through the Earth)", la.ElevationDeg)
 	}
 }
+
+func TestNormalizeLongitude(t *testing.T) {
+	tests := []struct {
+		name string
+		in   float64
+		want float64
+	}{
+		{"already in range", 139.7, 139.7},
+		{"zero", 0, 0},
+		{"just past +180 wraps to the west", 190, -170},
+		{"just past -180 wraps to the east", -190, 170},
+		{"+180 becomes -180 (range is [-180, 180))", 180, -180},
+		{"-180 stays -180", -180, -180},
+		{"full turn", 360, 0},
+		{"one and a half turns", 540, -180},
+		{"large negative", -725, -5},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			if got := NormalizeLongitude(tc.in); math.Abs(got-tc.want) > 1e-9 {
+				t.Errorf("NormalizeLongitude(%v) = %v, want %v", tc.in, got, tc.want)
+			}
+		})
+	}
+}
+
+func TestECEF_MatchesSubPoint(t *testing.T) {
+	// The Earth-fixed position must point at the same longitude as the
+	// sub-satellite point (longitude is the same for geocentric and
+	// geodetic coordinates), and its length must be Earth radius + altitude.
+	sat := loadISS(t)
+	when := sat.Epoch().Add(3 * time.Hour)
+	pos, vel, err := sat.ECEF(when)
+	if err != nil {
+		t.Fatal(err)
+	}
+	sub, err := sat.SubPoint(when)
+	if err != nil {
+		t.Fatal(err)
+	}
+	lon := math.Atan2(pos.Y, pos.X) * 180 / math.Pi
+	if d := math.Abs(NormalizeLongitude(lon - sub.LonDeg)); d > 0.01 {
+		t.Errorf("ECEF longitude %.4f, sub-point longitude %.4f", lon, sub.LonDeg)
+	}
+	r := math.Sqrt(pos.X*pos.X + pos.Y*pos.Y + pos.Z*pos.Z)
+	if r < 6356+380 || r > 6378+450 {
+		t.Errorf("|pos| = %.1f km, want Earth radius + ~420 km", r)
+	}
+	// Speed relative to the ground: a bit under the ~7.66 km/s inertial speed.
+	v := math.Sqrt(vel.X*vel.X + vel.Y*vel.Y + vel.Z*vel.Z)
+	if v < 7.0 || v > 7.7 {
+		t.Errorf("ground-relative speed %.3f km/s, want ~7.2-7.6", v)
+	}
+}

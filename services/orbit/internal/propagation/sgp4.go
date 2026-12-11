@@ -101,6 +101,38 @@ func (s *satellite) LookAngles(t time.Time, from domain.GroundPoint) (domain.Loo
 	}, nil
 }
 
+// earthRotationRadPerSec is the Earth's rotation rate (WGS-84).
+const earthRotationRadPerSec = 7.2921151467e-5
+
+// ECEF rotates the TEME state into the Earth-fixed frame.
+//
+// Position: rotate about the Z axis (the Earth's spin axis) by GMST, the
+// angle the Earth has turned. Velocity: rotate the same way, then subtract
+// the ground's own motion (omega x r), so the result is the velocity
+// relative to the rotating Earth. That is what "direction of travel over
+// the ground" means for the look side.
+func (s *satellite) ECEF(t time.Time) (pos, vel domain.Vec3, err error) {
+	eci, err := s.eciAt(t)
+	if err != nil {
+		return domain.Vec3{}, domain.Vec3{}, err
+	}
+	g := eci.GreenwichSiderealTime()
+	c, sn := math.Cos(g), math.Sin(g)
+	p, v := eci.Position, eci.Velocity
+
+	pos = domain.Vec3{
+		X: c*p.X + sn*p.Y,
+		Y: -sn*p.X + c*p.Y,
+		Z: p.Z,
+	}
+	vel = domain.Vec3{
+		X: c*v.X + sn*v.Y + earthRotationRadPerSec*pos.Y,
+		Y: -sn*v.X + c*v.Y - earthRotationRadPerSec*pos.X,
+		Z: v.Z,
+	}
+	return pos, vel, nil
+}
+
 // NormalizeLongitude maps any longitude in degrees to [-180, 180).
 // Examples: 190 -> -170, -190 -> 170, 180 -> -180, 540 -> -180.
 func NormalizeLongitude(lonDeg float64) float64 {
