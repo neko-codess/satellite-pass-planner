@@ -92,10 +92,10 @@ type AccessWindow struct {
 	TargetID       string
 	Start          time.Time
 	End            time.Time
-	MinOffNadirDeg float64  // best (smallest) off-nadir angle in the window
+	MinOffNadirDeg float64   // best (smallest) off-nadir angle in the window
 	BestTime       time.Time // when the smallest off-nadir angle happens
-	LookSide       LookSide // at BestTime
-	Ascending      bool     // moving north at BestTime
+	LookSide       LookSide  // at BestTime
+	Ascending      bool      // moving north at BestTime
 	ClippedStart   bool
 	ClippedEnd     bool
 }

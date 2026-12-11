@@ -9,10 +9,10 @@ import (
 // Plain vector maths for imaging access. Everything is in the Earth-fixed
 // (ECEF) frame, in km.
 
-func sub(a, b domain.Vec3) domain.Vec3   { return domain.Vec3{X: a.X - b.X, Y: a.Y - b.Y, Z: a.Z - b.Z} }
-func neg(a domain.Vec3) domain.Vec3      { return domain.Vec3{X: -a.X, Y: -a.Y, Z: -a.Z} }
-func dot(a, b domain.Vec3) float64       { return a.X*b.X + a.Y*b.Y + a.Z*b.Z }
-func norm(a domain.Vec3) float64         { return math.Sqrt(dot(a, a)) }
+func sub(a, b domain.Vec3) domain.Vec3 { return domain.Vec3{X: a.X - b.X, Y: a.Y - b.Y, Z: a.Z - b.Z} }
+func neg(a domain.Vec3) domain.Vec3    { return domain.Vec3{X: -a.X, Y: -a.Y, Z: -a.Z} }
+func dot(a, b domain.Vec3) float64     { return a.X*b.X + a.Y*b.Y + a.Z*b.Z }
+func norm(a domain.Vec3) float64       { return math.Sqrt(dot(a, a)) }
 func cross(a, b domain.Vec3) domain.Vec3 {
 	return domain.Vec3{X: a.Y*b.Z - a.Z*b.Y, Y: a.Z*b.X - a.X*b.Z, Z: a.X*b.Y - a.Y*b.X}
 }

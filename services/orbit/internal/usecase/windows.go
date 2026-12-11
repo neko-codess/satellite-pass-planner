@@ -110,8 +110,13 @@ func findWindows(ctx context.Context, w domain.TimeWindow, step, precision time.
 // bisect finds the moment the predicate changes value between a and b.
 // It assumes inside(a) != inside(b). Each round halves the gap, so a 30 s
 // gap needs only 5 rounds to get below 1 s (30 -> 15 -> 7.5 -> 3.75 ->
-// 1.9 -> 0.94). It returns the midpoint of the final gap, so the error is
-// at most precision/2.
+// 1.9 -> 0.94).
+//
+// It returns the end of the final gap where the predicate is TRUE, so a
+// reported window never includes time that is really outside it (error
+// at most `precision`, always on the safe side). An earlier version
+// returned the midpoint; the gRPC integration test caught it reporting a
+// minimum off-nadir of 14.9 deg for a [15, 45] range.
 func bisect(a, b time.Time, precision time.Duration, inside Predicate) (time.Time, error) {
 	aIn, err := inside(a)
 	if err != nil {
@@ -129,7 +134,10 @@ func bisect(a, b time.Time, precision time.Duration, inside Predicate) (time.Tim
 			b = mid // the change happens in the first half
 		}
 	}
-	return a.Add(b.Sub(a) / 2), nil
+	if aIn {
+		return a, nil // falling edge: a is the last moment still inside
+	}
+	return b, nil // rising edge: b is the first moment inside
 }
 
 // ValueFunc is any number that varies with time, e.g. elevation.

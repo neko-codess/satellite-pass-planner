@@ -88,12 +88,13 @@ func TestFindWindows(t *testing.T) {
 			}
 			for i := range got {
 				g, wnt := got[i], tc.want[i]
-				// Bisection is accurate to half the precision (0.5 s).
-				if d := g.Start.Sub(wnt.Start).Abs(); d > 500*time.Millisecond {
-					t.Errorf("window %d start off by %s", i, d)
+				// Bisection is accurate to the precision (1 s), and always
+				// errs on the inside: never earlier start, never later end.
+				if d := g.Start.Sub(wnt.Start); d < 0 || d > time.Second {
+					t.Errorf("window %d start off by %s (want 0..1 s later)", i, d)
 				}
-				if d := g.End.Sub(wnt.End).Abs(); d > 500*time.Millisecond {
-					t.Errorf("window %d end off by %s", i, d)
+				if d := wnt.End.Sub(g.End); d < 0 || d > time.Second {
+					t.Errorf("window %d end off by %s (want 0..1 s earlier)", i, d)
 				}
 				if g.ClippedStart != wnt.ClippedStart || g.ClippedEnd != wnt.ClippedEnd {
 					t.Errorf("window %d clipped = (%v, %v), want (%v, %v)",
@@ -136,8 +137,9 @@ func TestBisect_Rounds(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if d := got.Sub(at(17)).Abs(); d > 500*time.Millisecond {
-		t.Errorf("edge at %s, want 17 s (+-0.5 s)", got.Sub(t0))
+	// Rising edge: the result must be inside (>= 17 s) and within 1 s.
+	if d := got.Sub(at(17)); d < 0 || d > time.Second {
+		t.Errorf("edge at %s, want 17..18 s", got.Sub(t0))
 	}
 	if calls != 6 {
 		t.Errorf("predicate called %d times, want 6 (1 + 5 halvings)", calls)
