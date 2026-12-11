@@ -20,7 +20,7 @@ func TestFetch_CachesThenRefreshes(t *testing.T) {
 	iss := strings.Join(strings.Split(data.DemoTLEs, "\n")[:3], "\n")
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		hits.Add(1)
-		fmt.Fprint(w, iss)
+		_, _ = fmt.Fprint(w, iss)
 	}))
 	defer srv.Close()
 

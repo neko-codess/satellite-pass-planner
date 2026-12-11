@@ -193,11 +193,14 @@ func TestConcurrentRequests(t *testing.T) {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			req := httptest.NewRequest("GET", "/api/stations", nil)
-			if i%4 == 0 {
+			var req *http.Request
+			switch i % 4 {
+			case 0:
 				req = httptest.NewRequest("POST", "/api/reset", nil)
-			} else if i%4 == 1 {
+			case 1:
 				req = httptest.NewRequest("POST", "/api/targets", strings.NewReader(`{"name":"T","lat":1,"lon":2}`))
+			default:
+				req = httptest.NewRequest("GET", "/api/stations", nil)
 			}
 			req.RemoteAddr = "10.0.0." + string(rune('0'+i%10)) + ":1"
 			h.ServeHTTP(httptest.NewRecorder(), req)

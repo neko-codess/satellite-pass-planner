@@ -54,7 +54,7 @@ func run(log *slog.Logger) error {
 	if err != nil {
 		return err
 	}
-	defer conn.Close()
+	defer func() { _ = conn.Close() }()
 
 	// Wiring: the only place that knows every concrete type.
 	repo := memory.New()

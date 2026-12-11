@@ -41,7 +41,7 @@ func newClient(t *testing.T) orbitv1.OrbitServiceClient {
 	if err != nil {
 		t.Fatal(err)
 	}
-	t.Cleanup(func() { conn.Close() })
+	t.Cleanup(func() { _ = conn.Close() })
 	return orbitv1.NewOrbitServiceClient(conn)
 }
 

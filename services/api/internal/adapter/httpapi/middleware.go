@@ -187,7 +187,7 @@ func Gzip() Middleware {
 			gz := pool.Get().(*gzip.Writer)
 			defer pool.Put(gz)
 			gz.Reset(w)
-			defer gz.Close()
+			defer func() { _ = gz.Close() }()
 			w.Header().Set("Content-Encoding", "gzip")
 			w.Header().Add("Vary", "Accept-Encoding")
 			next.ServeHTTP(&gzipWriter{ResponseWriter: w, w: gz}, r)
