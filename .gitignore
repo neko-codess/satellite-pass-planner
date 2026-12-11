@@ -18,3 +18,7 @@ __pycache__/
 .idea/
 .vscode/
 .env
+
+# Built frontend copied into the API for go:embed
+services/api/internal/web/dist/*
+!services/api/internal/web/dist/.gitkeep
