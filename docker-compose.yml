@@ -1,0 +1,25 @@
+# The production setup, locally: two containers, same as on Cloud Run.
+#   docker compose up --build   ->  http://localhost:8080
+services:
+  orbit:
+    build:
+      context: .
+      dockerfile: services/orbit/Dockerfile
+    environment:
+      PORT: "50051"
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    environment:
+      PORT: "8080"
+      ORBIT_ADDR: "orbit:50051"
+      ORBIT_TLS: "false"
+      CELESTRAK_ENABLED: "true"
+    ports:
+      - "8080:8080"
+    depends_on:
+      - orbit
+    restart: unless-stopped

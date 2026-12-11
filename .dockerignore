@@ -1,0 +1,13 @@
+.git
+bin
+**/node_modules
+web/dist
+web/test-results
+web/playwright-report
+services/api/internal/web/dist/assets
+services/api/internal/web/dist/index.html
+tools/reference/.venv
+testdata
+docs
+*.md
+!README.md
