@@ -61,8 +61,11 @@ message AccessWindow {
   google.protobuf.Timestamp start = 3;
   google.protobuf.Timestamp end = 4;
   double min_off_nadir_deg = 5;
-  string look_side = 6; // "left" | "right"
-  bool ascending = 7;
+  string look_side = 6; // "left" | "right", at best_time
+  bool ascending = 7;   // moving north at best_time
+  google.protobuf.Timestamp best_time = 8; // when the off-nadir angle is smallest
+  bool clipped_start = 9;
+  bool clipped_end = 10;
 }
 
 message ComputeTracksRequest {

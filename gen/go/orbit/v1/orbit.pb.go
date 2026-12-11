@@ -438,8 +438,11 @@ type AccessWindow struct {
 	Start          *timestamppb.Timestamp `protobuf:"bytes,3,opt,name=start,proto3" json:"start,omitempty"`
 	End            *timestamppb.Timestamp `protobuf:"bytes,4,opt,name=end,proto3" json:"end,omitempty"`
 	MinOffNadirDeg float64                `protobuf:"fixed64,5,opt,name=min_off_nadir_deg,json=minOffNadirDeg,proto3" json:"min_off_nadir_deg,omitempty"`
-	LookSide       string                 `protobuf:"bytes,6,opt,name=look_side,json=lookSide,proto3" json:"look_side,omitempty"` // "left" | "right"
-	Ascending      bool                   `protobuf:"varint,7,opt,name=ascending,proto3" json:"ascending,omitempty"`
+	LookSide       string                 `protobuf:"bytes,6,opt,name=look_side,json=lookSide,proto3" json:"look_side,omitempty"` // "left" | "right", at best_time
+	Ascending      bool                   `protobuf:"varint,7,opt,name=ascending,proto3" json:"ascending,omitempty"`              // moving north at best_time
+	BestTime       *timestamppb.Timestamp `protobuf:"bytes,8,opt,name=best_time,json=bestTime,proto3" json:"best_time,omitempty"` // when the off-nadir angle is smallest
+	ClippedStart   bool                   `protobuf:"varint,9,opt,name=clipped_start,json=clippedStart,proto3" json:"clipped_start,omitempty"`
+	ClippedEnd     bool                   `protobuf:"varint,10,opt,name=clipped_end,json=clippedEnd,proto3" json:"clipped_end,omitempty"`
 	unknownFields  protoimpl.UnknownFields
 	sizeCache      protoimpl.SizeCache
 }
@@ -519,6 +522,27 @@ func (x *AccessWindow) GetLookSide() string {
 func (x *AccessWindow) GetAscending() bool {
 	if x != nil {
 		return x.Ascending
+	}
+	return false
+}
+
+func (x *AccessWindow) GetBestTime() *timestamppb.Timestamp {
+	if x != nil {
+		return x.BestTime
+	}
+	return nil
+}
+
+func (x *AccessWindow) GetClippedStart() bool {
+	if x != nil {
+		return x.ClippedStart
+	}
+	return false
+}
+
+func (x *AccessWindow) GetClippedEnd() bool {
+	if x != nil {
+		return x.ClippedEnd
 	}
 	return false
 }
@@ -896,7 +920,7 @@ const file_orbit_v1_orbit_proto_rawDesc = "" +
 	"\x11max_elevation_deg\x18\x06 \x01(\x01R\x0fmaxElevationDeg\x12#\n" +
 	"\rclipped_start\x18\a \x01(\bR\fclippedStart\x12\x1f\n" +
 	"\vclipped_end\x18\b \x01(\bR\n" +
-	"clippedEnd\"\x8f\x02\n" +
+	"clippedEnd\"\x8e\x03\n" +
 	"\fAccessWindow\x12\x1c\n" +
 	"\tsatellite\x18\x01 \x01(\tR\tsatellite\x12\x1b\n" +
 	"\ttarget_id\x18\x02 \x01(\tR\btargetId\x120\n" +
@@ -904,7 +928,12 @@ const file_orbit_v1_orbit_proto_rawDesc = "" +
 	"\x03end\x18\x04 \x01(\v2\x1a.google.protobuf.TimestampR\x03end\x12)\n" +
 	"\x11min_off_nadir_deg\x18\x05 \x01(\x01R\x0eminOffNadirDeg\x12\x1b\n" +
 	"\tlook_side\x18\x06 \x01(\tR\blookSide\x12\x1c\n" +
-	"\tascending\x18\a \x01(\bR\tascending\"\x8a\x01\n" +
+	"\tascending\x18\a \x01(\bR\tascending\x127\n" +
+	"\tbest_time\x18\b \x01(\v2\x1a.google.protobuf.TimestampR\bbestTime\x12#\n" +
+	"\rclipped_start\x18\t \x01(\bR\fclippedStart\x12\x1f\n" +
+	"\vclipped_end\x18\n" +
+	" \x01(\bR\n" +
+	"clippedEnd\"\x8a\x01\n" +
 	"\x14ComputeTracksRequest\x12!\n" +
 	"\x04tles\x18\x01 \x03(\v2\r.orbit.v1.TleR\x04tles\x12,\n" +
 	"\x06window\x18\x02 \x01(\v2\x14.orbit.v1.TimeWindowR\x06window\x12!\n" +
@@ -972,28 +1001,29 @@ var file_orbit_v1_orbit_proto_depIdxs = []int32{
 	13, // 6: orbit.v1.Pass.max_elevation_time:type_name -> google.protobuf.Timestamp
 	13, // 7: orbit.v1.AccessWindow.start:type_name -> google.protobuf.Timestamp
 	13, // 8: orbit.v1.AccessWindow.end:type_name -> google.protobuf.Timestamp
-	0,  // 9: orbit.v1.ComputeTracksRequest.tles:type_name -> orbit.v1.Tle
-	2,  // 10: orbit.v1.ComputeTracksRequest.window:type_name -> orbit.v1.TimeWindow
-	4,  // 11: orbit.v1.ComputeTracksResponse.tracks:type_name -> orbit.v1.Track
-	0,  // 12: orbit.v1.FindPassesRequest.tles:type_name -> orbit.v1.Tle
-	1,  // 13: orbit.v1.FindPassesRequest.stations:type_name -> orbit.v1.GroundPoint
-	2,  // 14: orbit.v1.FindPassesRequest.window:type_name -> orbit.v1.TimeWindow
-	5,  // 15: orbit.v1.FindPassesResponse.passes:type_name -> orbit.v1.Pass
-	0,  // 16: orbit.v1.FindAccessRequest.tles:type_name -> orbit.v1.Tle
-	1,  // 17: orbit.v1.FindAccessRequest.targets:type_name -> orbit.v1.GroundPoint
-	2,  // 18: orbit.v1.FindAccessRequest.window:type_name -> orbit.v1.TimeWindow
-	6,  // 19: orbit.v1.FindAccessResponse.windows:type_name -> orbit.v1.AccessWindow
-	7,  // 20: orbit.v1.OrbitService.ComputeTracks:input_type -> orbit.v1.ComputeTracksRequest
-	9,  // 21: orbit.v1.OrbitService.FindPasses:input_type -> orbit.v1.FindPassesRequest
-	11, // 22: orbit.v1.OrbitService.FindAccess:input_type -> orbit.v1.FindAccessRequest
-	8,  // 23: orbit.v1.OrbitService.ComputeTracks:output_type -> orbit.v1.ComputeTracksResponse
-	10, // 24: orbit.v1.OrbitService.FindPasses:output_type -> orbit.v1.FindPassesResponse
-	12, // 25: orbit.v1.OrbitService.FindAccess:output_type -> orbit.v1.FindAccessResponse
-	23, // [23:26] is the sub-list for method output_type
-	20, // [20:23] is the sub-list for method input_type
-	20, // [20:20] is the sub-list for extension type_name
-	20, // [20:20] is the sub-list for extension extendee
-	0,  // [0:20] is the sub-list for field type_name
+	13, // 9: orbit.v1.AccessWindow.best_time:type_name -> google.protobuf.Timestamp
+	0,  // 10: orbit.v1.ComputeTracksRequest.tles:type_name -> orbit.v1.Tle
+	2,  // 11: orbit.v1.ComputeTracksRequest.window:type_name -> orbit.v1.TimeWindow
+	4,  // 12: orbit.v1.ComputeTracksResponse.tracks:type_name -> orbit.v1.Track
+	0,  // 13: orbit.v1.FindPassesRequest.tles:type_name -> orbit.v1.Tle
+	1,  // 14: orbit.v1.FindPassesRequest.stations:type_name -> orbit.v1.GroundPoint
+	2,  // 15: orbit.v1.FindPassesRequest.window:type_name -> orbit.v1.TimeWindow
+	5,  // 16: orbit.v1.FindPassesResponse.passes:type_name -> orbit.v1.Pass
+	0,  // 17: orbit.v1.FindAccessRequest.tles:type_name -> orbit.v1.Tle
+	1,  // 18: orbit.v1.FindAccessRequest.targets:type_name -> orbit.v1.GroundPoint
+	2,  // 19: orbit.v1.FindAccessRequest.window:type_name -> orbit.v1.TimeWindow
+	6,  // 20: orbit.v1.FindAccessResponse.windows:type_name -> orbit.v1.AccessWindow
+	7,  // 21: orbit.v1.OrbitService.ComputeTracks:input_type -> orbit.v1.ComputeTracksRequest
+	9,  // 22: orbit.v1.OrbitService.FindPasses:input_type -> orbit.v1.FindPassesRequest
+	11, // 23: orbit.v1.OrbitService.FindAccess:input_type -> orbit.v1.FindAccessRequest
+	8,  // 24: orbit.v1.OrbitService.ComputeTracks:output_type -> orbit.v1.ComputeTracksResponse
+	10, // 25: orbit.v1.OrbitService.FindPasses:output_type -> orbit.v1.FindPassesResponse
+	12, // 26: orbit.v1.OrbitService.FindAccess:output_type -> orbit.v1.FindAccessResponse
+	24, // [24:27] is the sub-list for method output_type
+	21, // [21:24] is the sub-list for method input_type
+	21, // [21:21] is the sub-list for extension type_name
+	21, // [21:21] is the sub-list for extension extendee
+	0,  // [0:21] is the sub-list for field type_name
 }
 
 func init() { file_orbit_v1_orbit_proto_init() }
