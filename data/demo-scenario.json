@@ -1,0 +1,29 @@
+{
+  "satellites": [
+    { "name": "ISS (ZARYA)", "noradId": 25544 },
+    { "name": "SENTINEL-1A", "noradId": 39634 },
+    { "name": "SENTINEL-2A", "noradId": 40697 },
+    { "name": "SENTINEL-2B", "noradId": 42063 },
+    { "name": "LANDSAT 8", "noradId": 39084 },
+    { "name": "LANDSAT 9", "noradId": 49260 }
+  ],
+  "stations": [
+    { "id": "tokyo", "name": "Tokyo", "lat": 35.68, "lon": 139.77, "altM": 40, "minElevation": 10 },
+    { "id": "svalbard", "name": "Svalbard", "lat": 78.23, "lon": 15.39, "altM": 450, "minElevation": 5 },
+    { "id": "hawaii", "name": "Hawaii", "lat": 19.82, "lon": -155.47, "altM": 300, "minElevation": 10 },
+    { "id": "kiruna", "name": "Kiruna", "lat": 67.86, "lon": 20.96, "altM": 400, "minElevation": 10 }
+  ],
+  "targets": [
+    { "id": "mt-fuji", "name": "Mt Fuji", "lat": 35.36, "lon": 138.73 },
+    { "id": "tokyo-bay", "name": "Tokyo Bay", "lat": 35.50, "lon": 139.85 },
+    { "id": "sydney-harbour", "name": "Sydney Harbour", "lat": -33.85, "lon": 151.25 },
+    { "id": "amazon", "name": "Amazon rainforest", "lat": -3.47, "lon": -62.37 }
+  ],
+  "defaults": {
+    "windowHours": 48,
+    "minElevation": 10,
+    "minOffNadir": 15,
+    "maxOffNadir": 45,
+    "trackStepSeconds": 60
+  }
+}

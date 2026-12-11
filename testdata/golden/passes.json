@@ -1,0 +1,2400 @@
+{
+ "generator": "skyfield",
+ "start": "2026-12-11T00:00:00Z",
+ "hours": 48,
+ "minElevationDeg": 10.0,
+ "passes": [
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T03:37:02.893208Z",
+   "los": "2026-12-11T03:42:30.552746Z",
+   "maxElevationTime": "2026-12-11T03:39:46.932672Z",
+   "maxElevationDeg": 22.995418682413014
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T05:13:33.023218Z",
+   "los": "2026-12-11T05:19:34.057711Z",
+   "maxElevationTime": "2026-12-11T05:16:33.795160Z",
+   "maxElevationDeg": 32.249541130063115
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T20:17:33.676992Z",
+   "los": "2026-12-11T20:23:33.650457Z",
+   "maxElevationTime": "2026-12-11T20:20:33.478672Z",
+   "maxElevationDeg": 31.073181377344337
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T21:54:32.546738Z",
+   "los": "2026-12-11T22:00:06.510768Z",
+   "maxElevationTime": "2026-12-11T21:57:19.295863Z",
+   "maxElevationDeg": 23.81265814058393
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T02:49:16.302319Z",
+   "los": "2026-12-12T02:53:29.498733Z",
+   "maxElevationTime": "2026-12-12T02:51:22.950877Z",
+   "maxElevationDeg": 15.611754627780567
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T04:25:07.653461Z",
+   "los": "2026-12-12T04:31:42.363209Z",
+   "maxElevationTime": "2026-12-12T04:28:25.492943Z",
+   "maxElevationDeg": 64.79828132798714
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T19:30:13.014186Z",
+   "los": "2026-12-12T19:34:43.243499Z",
+   "maxElevationTime": "2026-12-12T19:32:28.103295Z",
+   "maxElevationDeg": 16.958690172510313
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T21:05:49.619844Z",
+   "los": "2026-12-12T21:12:08.947257Z",
+   "maxElevationTime": "2026-12-12T21:08:59.077235Z",
+   "maxElevationDeg": 38.67976252769802
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T00:37:59.240518Z",
+   "los": "2026-12-11T00:42:13.562736Z",
+   "maxElevationTime": "2026-12-11T00:40:06.522467Z",
+   "maxElevationDeg": 15.803701102531281
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T02:14:08.495003Z",
+   "los": "2026-12-11T02:19:22.116798Z",
+   "maxElevationTime": "2026-12-11T02:16:45.231630Z",
+   "maxElevationDeg": 21.501519213736824
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T15:34:31.372686Z",
+   "los": "2026-12-11T15:41:11.264944Z",
+   "maxElevationTime": "2026-12-11T15:37:51.360577Z",
+   "maxElevationDeg": 77.74115259586021
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T01:25:25.033733Z",
+   "los": "2026-12-12T01:31:50.179501Z",
+   "maxElevationTime": "2026-12-12T01:28:37.556607Z",
+   "maxElevationDeg": 48.7217921054644
+  },
+  {
+   "satellite": "ISS (ZARYA)",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T14:46:29.978860Z",
+   "los": "2026-12-12T14:52:51.954941Z",
+   "maxElevationTime": "2026-12-12T14:49:40.967765Z",
+   "maxElevationDeg": 42.26898479370189
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T06:50:49.735072Z",
+   "los": "2026-12-11T06:53:27.192234Z",
+   "maxElevationTime": "2026-12-11T06:52:08.450678Z",
+   "maxElevationDeg": 11.074745001155645
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T08:24:18.532370Z",
+   "los": "2026-12-11T08:33:36.661831Z",
+   "maxElevationTime": "2026-12-11T08:28:56.522534Z",
+   "maxElevationDeg": 67.65361478802055
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T20:24:33.841883Z",
+   "los": "2026-12-11T20:33:08.425895Z",
+   "maxElevationTime": "2026-12-11T20:28:51.952009Z",
+   "maxElevationDeg": 35.59988160579529
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T22:02:38.947479Z",
+   "los": "2026-12-11T22:09:21.464467Z",
+   "maxElevationTime": "2026-12-11T22:06:00.406173Z",
+   "maxElevationDeg": 19.878221422373784
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T07:25:42.172163Z",
+   "los": "2026-12-12T07:33:31.501100Z",
+   "maxElevationTime": "2026-12-12T07:29:36.428869Z",
+   "maxElevationDeg": 27.042797580079167
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T09:03:04.436833Z",
+   "los": "2026-12-12T09:10:49.079817Z",
+   "maxElevationTime": "2026-12-12T09:06:55.960341Z",
+   "maxElevationDeg": 25.490292252096207
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T21:02:05.379781Z",
+   "los": "2026-12-12T21:11:26.994679Z",
+   "maxElevationTime": "2026-12-12T21:06:46.958901Z",
+   "maxElevationDeg": 85.51490257701438
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T02:10:08.604089Z",
+   "los": "2026-12-11T02:14:13.271601Z",
+   "maxElevationTime": "2026-12-11T02:12:10.991235Z",
+   "maxElevationDeg": 12.553280854264909
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T03:47:43.398685Z",
+   "los": "2026-12-11T03:55:02.042051Z",
+   "maxElevationTime": "2026-12-11T03:51:23.068465Z",
+   "maxElevationDeg": 21.863251517465727
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T05:25:32.408372Z",
+   "los": "2026-12-11T05:34:25.282811Z",
+   "maxElevationTime": "2026-12-11T05:29:59.255125Z",
+   "maxElevationDeg": 39.82738934896397
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T07:03:18.538654Z",
+   "los": "2026-12-11T07:12:44.109073Z",
+   "maxElevationTime": "2026-12-11T07:08:01.766690Z",
+   "maxElevationDeg": 72.91908569392771
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T08:40:54.764826Z",
+   "los": "2026-12-11T08:50:18.093937Z",
+   "maxElevationTime": "2026-12-11T08:45:36.584862Z",
+   "maxElevationDeg": 72.59545966457237
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T10:18:17.128470Z",
+   "los": "2026-12-11T10:27:30.899274Z",
+   "maxElevationTime": "2026-12-11T10:22:54.122461Z",
+   "maxElevationDeg": 57.58834273517453
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T11:55:28.820757Z",
+   "los": "2026-12-11T12:04:44.460592Z",
+   "maxElevationTime": "2026-12-11T12:00:06.564453Z",
+   "maxElevationDeg": 59.728060080653755
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T13:32:44.862045Z",
+   "los": "2026-12-11T13:42:10.586355Z",
+   "maxElevationTime": "2026-12-11T13:37:27.425187Z",
+   "maxElevationDeg": 80.09214246758573
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T15:10:28.593185Z",
+   "los": "2026-12-11T15:19:49.994405Z",
+   "maxElevationTime": "2026-12-11T15:15:08.889794Z",
+   "maxElevationDeg": 62.72525754374511
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T16:49:02.775067Z",
+   "los": "2026-12-11T16:57:37.702871Z",
+   "maxElevationTime": "2026-12-11T16:53:19.820183Z",
+   "maxElevationDeg": 33.807580350998464
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T18:28:46.026661Z",
+   "los": "2026-12-11T18:35:25.625298Z",
+   "maxElevationTime": "2026-12-11T18:32:05.533364Z",
+   "maxElevationDeg": 18.78851678069634
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T20:10:09.753107Z",
+   "los": "2026-12-11T20:12:43.683554Z",
+   "maxElevationTime": "2026-12-11T20:11:26.694070Z",
+   "maxElevationDeg": 10.940370208575489
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T02:48:00.232444Z",
+   "los": "2026-12-12T02:53:37.356586Z",
+   "maxElevationTime": "2026-12-12T02:50:48.978139Z",
+   "maxElevationDeg": 15.489568249806155
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T04:25:44.650041Z",
+   "los": "2026-12-12T04:33:48.926433Z",
+   "maxElevationTime": "2026-12-12T04:29:47.098052Z",
+   "maxElevationDeg": 27.445803750969127
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T06:03:33.573992Z",
+   "los": "2026-12-12T06:12:45.072509Z",
+   "maxElevationTime": "2026-12-12T06:08:09.770321Z",
+   "maxElevationDeg": 50.78049212585976
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T07:41:16.554783Z",
+   "los": "2026-12-12T07:50:43.864320Z",
+   "maxElevationTime": "2026-12-12T07:46:00.539926Z",
+   "maxElevationDeg": 87.99707638728731
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T09:18:47.611118Z",
+   "los": "2026-12-12T09:28:06.701588Z",
+   "maxElevationTime": "2026-12-12T09:23:27.382403Z",
+   "maxElevationDeg": 64.4190556139627
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T10:56:04.809511Z",
+   "los": "2026-12-12T11:05:17.568331Z",
+   "maxElevationTime": "2026-12-12T11:00:41.153697Z",
+   "maxElevationDeg": 56.52848732005286
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T12:33:15.754790Z",
+   "los": "2026-12-12T12:42:35.295187Z",
+   "maxElevationTime": "2026-12-12T12:37:55.368039Z",
+   "maxElevationDeg": 65.16137918127262
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T14:10:39.642625Z",
+   "los": "2026-12-12T14:20:06.949305Z",
+   "maxElevationTime": "2026-12-12T14:15:22.875207Z",
+   "maxElevationDeg": 86.39070762811313
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T15:48:40.507810Z",
+   "los": "2026-12-12T15:57:50.304024Z",
+   "maxElevationTime": "2026-12-12T15:53:14.974034Z",
+   "maxElevationDeg": 49.44055141800067
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T17:27:39.476361Z",
+   "los": "2026-12-12T17:35:39.299750Z",
+   "maxElevationTime": "2026-12-12T17:31:38.975686Z",
+   "maxElevationDeg": 26.756204917907514
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T19:07:54.780970Z",
+   "los": "2026-12-12T19:13:23.110068Z",
+   "maxElevationTime": "2026-12-12T19:10:38.867869Z",
+   "maxElevationDeg": 15.128115475235433
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T03:25:45.337760Z",
+   "los": "2026-12-11T03:33:35.611049Z",
+   "maxElevationTime": "2026-12-11T03:29:40.373017Z",
+   "maxElevationDeg": 27.203704602727466
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T05:03:55.862237Z",
+   "los": "2026-12-11T05:09:59.196255Z",
+   "maxElevationTime": "2026-12-11T05:06:57.245964Z",
+   "maxElevationDeg": 17.103974414511562
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T15:34:45.791879Z",
+   "los": "2026-12-11T15:40:55.554187Z",
+   "maxElevationTime": "2026-12-11T15:37:50.959774Z",
+   "maxElevationDeg": 17.465999278858597
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T17:11:13.855958Z",
+   "los": "2026-12-11T17:19:00.742704Z",
+   "maxElevationTime": "2026-12-11T17:15:07.389594Z",
+   "maxElevationDeg": 26.67986804350176
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T04:02:43.769782Z",
+   "los": "2026-12-12T04:12:03.651316Z",
+   "maxElevationTime": "2026-12-12T04:07:23.194861Z",
+   "maxElevationDeg": 83.15332665621203
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T16:11:12.903573Z",
+   "los": "2026-12-12T16:20:17.779113Z",
+   "maxElevationTime": "2026-12-12T16:15:45.745102Z",
+   "maxElevationDeg": 52.17450435245898
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T03:50:44.562378Z",
+   "los": "2026-12-11T03:57:58.320596Z",
+   "maxElevationTime": "2026-12-11T03:54:21.856713Z",
+   "maxElevationDeg": 21.506576112679888
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T05:27:56.812618Z",
+   "los": "2026-12-11T05:37:19.663237Z",
+   "maxElevationTime": "2026-12-11T05:32:38.990368Z",
+   "maxElevationDeg": 67.70503987188128
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T07:05:33.970187Z",
+   "los": "2026-12-11T07:14:25.552980Z",
+   "maxElevationTime": "2026-12-11T07:10:00.294230Z",
+   "maxElevationDeg": 42.66827437285278
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T08:43:06.101913Z",
+   "los": "2026-12-11T08:50:07.080036Z",
+   "maxElevationTime": "2026-12-11T08:46:36.624086Z",
+   "maxElevationDeg": 21.302805742379395
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T10:19:57.833174Z",
+   "los": "2026-12-11T10:25:33.272956Z",
+   "maxElevationTime": "2026-12-11T10:22:45.482154Z",
+   "maxElevationDeg": 15.900216190793719
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T11:55:36.787079Z",
+   "los": "2026-12-11T12:02:04.806137Z",
+   "maxElevationTime": "2026-12-11T11:58:50.795401Z",
+   "maxElevationDeg": 18.79007214937109
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T13:31:05.180389Z",
+   "los": "2026-12-11T13:39:30.201709Z",
+   "maxElevationTime": "2026-12-11T13:35:17.377210Z",
+   "maxElevationDeg": 33.628437066905256
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T15:07:42.256690Z",
+   "los": "2026-12-11T15:17:08.422921Z",
+   "maxElevationTime": "2026-12-11T15:12:24.502031Z",
+   "maxElevationDeg": 88.3450221017128
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T16:46:18.613254Z",
+   "los": "2026-12-11T16:54:32.654549Z",
+   "maxElevationTime": "2026-12-11T16:50:24.798159Z",
+   "maxElevationDeg": 29.326844369461362
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T02:52:45.068436Z",
+   "los": "2026-12-12T02:54:47.016317Z",
+   "maxElevationTime": "2026-12-12T02:53:45.994077Z",
+   "maxElevationDeg": 10.584154511546068
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T04:28:25.428731Z",
+   "los": "2026-12-12T04:36:56.339458Z",
+   "maxElevationTime": "2026-12-12T04:32:41.676868Z",
+   "maxElevationDeg": 33.02739222394012
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T06:05:52.797135Z",
+   "los": "2026-12-12T06:15:17.481861Z",
+   "maxElevationTime": "2026-12-12T06:10:35.769650Z",
+   "maxElevationDeg": 79.35231151058714
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T07:43:30.925288Z",
+   "los": "2026-12-12T07:51:44.640534Z",
+   "maxElevationTime": "2026-12-12T07:47:38.020508Z",
+   "maxElevationDeg": 31.030306280350608
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T09:20:52.934437Z",
+   "los": "2026-12-12T09:27:09.671802Z",
+   "maxElevationTime": "2026-12-12T09:24:01.279101Z",
+   "maxElevationDeg": 18.072592357052756
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T10:57:16.250604Z",
+   "los": "2026-12-12T11:02:55.098776Z",
+   "maxElevationTime": "2026-12-12T11:00:05.706172Z",
+   "maxElevationDeg": 16.058220533878494
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T12:32:39.586569Z",
+   "los": "2026-12-12T12:39:53.494978Z",
+   "maxElevationTime": "2026-12-12T12:36:16.336630Z",
+   "maxElevationDeg": 22.50980154622365
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T14:08:27.479955Z",
+   "los": "2026-12-12T14:17:27.417762Z",
+   "maxElevationTime": "2026-12-12T14:12:56.875798Z",
+   "maxElevationDeg": 47.10899638314798
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T15:45:45.152455Z",
+   "los": "2026-12-12T15:55:03.648400Z",
+   "maxElevationTime": "2026-12-12T15:50:23.496831Z",
+   "maxElevationDeg": 59.704023955227136
+  },
+  {
+   "satellite": "SENTINEL-1A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T17:25:25.710320Z",
+   "los": "2026-12-12T17:32:09.464959Z",
+   "maxElevationTime": "2026-12-12T17:28:47.055315Z",
+   "maxElevationDeg": 19.134141854970448
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T00:33:22.409431Z",
+   "los": "2026-12-11T00:41:37.791737Z",
+   "maxElevationTime": "2026-12-11T00:37:30.997099Z",
+   "maxElevationDeg": 23.697943404111648
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T02:12:17.496369Z",
+   "los": "2026-12-11T02:21:39.822871Z",
+   "maxElevationTime": "2026-12-11T02:16:59.167060Z",
+   "maxElevationDeg": 35.32646482369898
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T11:48:19.838855Z",
+   "los": "2026-12-11T11:56:56.438105Z",
+   "maxElevationTime": "2026-12-11T11:52:37.742827Z",
+   "maxElevationDeg": 27.04817067599273
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T13:27:20.810856Z",
+   "los": "2026-12-11T13:36:31.952867Z",
+   "maxElevationTime": "2026-12-11T13:31:55.508581Z",
+   "maxElevationDeg": 31.43174604720653
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T00:05:42.971640Z",
+   "los": "2026-12-12T00:09:04.397987Z",
+   "maxElevationTime": "2026-12-12T00:07:23.762121Z",
+   "maxElevationDeg": 11.437235069916582
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T01:42:06.393459Z",
+   "los": "2026-12-12T01:52:25.977787Z",
+   "maxElevationTime": "2026-12-12T01:47:17.037882Z",
+   "maxElevationDeg": 69.90098910600084
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T11:20:25.991809Z",
+   "los": "2026-12-12T11:25:48.049004Z",
+   "maxElevationTime": "2026-12-12T11:23:06.922620Z",
+   "maxElevationDeg": 14.323779961451649
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T12:56:51.222429Z",
+   "los": "2026-12-12T13:07:09.039959Z",
+   "maxElevationTime": "2026-12-12T13:01:59.130193Z",
+   "maxElevationDeg": 63.323880505088745
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T00:16:35.344042Z",
+   "los": "2026-12-11T00:22:02.389180Z",
+   "maxElevationTime": "2026-12-11T00:19:18.781458Z",
+   "maxElevationDeg": 14.07879527298765
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T05:24:55.199240Z",
+   "los": "2026-12-11T05:26:30.675367Z",
+   "maxElevationTime": "2026-12-11T05:25:43.015919Z",
+   "maxElevationDeg": 10.296696780513074
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T07:04:16.562037Z",
+   "los": "2026-12-11T07:10:45.223900Z",
+   "maxElevationTime": "2026-12-11T07:07:30.964161Z",
+   "maxElevationDeg": 16.285900742661276
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T08:44:14.937186Z",
+   "los": "2026-12-11T08:53:11.413456Z",
+   "maxElevationTime": "2026-12-11T08:48:43.628547Z",
+   "maxElevationDeg": 27.797562013437812
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T10:24:12.641488Z",
+   "los": "2026-12-11T10:34:22.146088Z",
+   "maxElevationTime": "2026-12-11T10:29:17.842609Z",
+   "maxElevationDeg": 49.228158208526686
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T12:04:02.307410Z",
+   "los": "2026-12-11T12:14:32.416727Z",
+   "maxElevationTime": "2026-12-11T12:09:17.677617Z",
+   "maxElevationDeg": 82.37216622290951
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T13:43:38.895432Z",
+   "los": "2026-12-11T13:54:03.528374Z",
+   "maxElevationTime": "2026-12-11T13:48:51.502064Z",
+   "maxElevationDeg": 71.07710914394436
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T15:23:01.332011Z",
+   "los": "2026-12-11T15:33:20.231691Z",
+   "maxElevationTime": "2026-12-11T15:28:10.851113Z",
+   "maxElevationDeg": 62.66532783817188
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T17:02:18.010021Z",
+   "los": "2026-12-11T17:12:42.568653Z",
+   "maxElevationTime": "2026-12-11T17:07:29.974010Z",
+   "maxElevationDeg": 70.9437312042509
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T18:41:48.895639Z",
+   "los": "2026-12-11T18:52:19.032354Z",
+   "maxElevationTime": "2026-12-11T18:47:03.572227Z",
+   "maxElevationDeg": 82.63536731046538
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T20:21:58.786799Z",
+   "los": "2026-12-11T20:32:08.601315Z",
+   "maxElevationTime": "2026-12-11T20:27:03.181044Z",
+   "maxElevationDeg": 49.447212650981946
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T22:03:08.983687Z",
+   "los": "2026-12-11T22:12:06.304611Z",
+   "maxElevationTime": "2026-12-11T22:07:37.168955Z",
+   "maxElevationDeg": 27.917507511173643
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T23:45:34.542065Z",
+   "los": "2026-12-11T23:52:04.717579Z",
+   "maxElevationTime": "2026-12-11T23:48:49.381000Z",
+   "maxElevationDeg": 16.35013949635017
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T01:29:47.229454Z",
+   "los": "2026-12-12T01:31:27.489703Z",
+   "maxElevationTime": "2026-12-12T01:30:37.329202Z",
+   "maxElevationDeg": 10.327320065125173
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T06:34:18.971546Z",
+   "los": "2026-12-12T06:39:44.200762Z",
+   "maxElevationTime": "2026-12-12T06:37:01.563704Z",
+   "maxElevationDeg": 14.025960511479246
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T08:14:14.651759Z",
+   "los": "2026-12-12T08:22:35.684447Z",
+   "maxElevationTime": "2026-12-12T08:18:25.537020Z",
+   "maxElevationDeg": 23.565467061714973
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T09:54:13.560118Z",
+   "los": "2026-12-12T10:04:07.735088Z",
+   "maxElevationTime": "2026-12-12T09:59:11.060013Z",
+   "maxElevationDeg": 41.39977442969729
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T11:34:06.220552Z",
+   "los": "2026-12-12T11:44:34.180292Z",
+   "maxElevationTime": "2026-12-12T11:39:20.620617Z",
+   "maxElevationDeg": 71.92993326283838
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T13:13:47.139469Z",
+   "los": "2026-12-12T13:24:14.476924Z",
+   "maxElevationTime": "2026-12-12T13:19:01.004353Z",
+   "maxElevationDeg": 77.14718658308897
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T14:53:13.469811Z",
+   "los": "2026-12-12T15:03:32.983570Z",
+   "maxElevationTime": "2026-12-12T14:58:23.293639Z",
+   "maxElevationDeg": 63.40981518791917
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T16:32:30.229897Z",
+   "los": "2026-12-12T16:42:52.154305Z",
+   "maxElevationTime": "2026-12-12T16:37:41.059433Z",
+   "maxElevationDeg": 66.63409366811044
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T18:11:54.283487Z",
+   "los": "2026-12-12T18:22:24.180774Z",
+   "maxElevationTime": "2026-12-12T18:17:08.777093Z",
+   "maxElevationDeg": 87.66946343435018
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T19:51:49.966033Z",
+   "los": "2026-12-12T20:02:10.271942Z",
+   "maxElevationTime": "2026-12-12T19:56:59.564877Z",
+   "maxElevationDeg": 58.58057414494308
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T21:32:40.223459Z",
+   "los": "2026-12-12T21:42:06.131152Z",
+   "maxElevationTime": "2026-12-12T21:37:22.696238Z",
+   "maxElevationDeg": 33.053616817344725
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T23:14:41.859095Z",
+   "los": "2026-12-12T23:22:05.429451Z",
+   "maxElevationTime": "2026-12-12T23:18:23.373202Z",
+   "maxElevationDeg": 19.100735946614485
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T08:20:54.642991Z",
+   "los": "2026-12-11T08:31:08.701419Z",
+   "maxElevationTime": "2026-12-11T08:26:01.355952Z",
+   "maxElevationDeg": 63.12712049475745
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T20:44:54.239648Z",
+   "los": "2026-12-11T20:55:08.808514Z",
+   "maxElevationTime": "2026-12-11T20:50:01.964674Z",
+   "maxElevationDeg": 61.745896659323144
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T07:51:55.650613Z",
+   "los": "2026-12-12T08:00:43.605544Z",
+   "maxElevationTime": "2026-12-12T07:56:19.679114Z",
+   "maxElevationDeg": 28.663571882900033
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T09:31:51.068184Z",
+   "los": "2026-12-12T09:39:24.362728Z",
+   "maxElevationTime": "2026-12-12T09:35:37.218718Z",
+   "maxElevationDeg": 20.380913645546105
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T20:15:47.258981Z",
+   "los": "2026-12-12T20:24:32.832393Z",
+   "maxElevationTime": "2026-12-12T20:20:10.562240Z",
+   "maxElevationDeg": 27.668928404765754
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T21:55:30.911700Z",
+   "los": "2026-12-12T22:03:12.295397Z",
+   "maxElevationTime": "2026-12-12T21:59:21.542635Z",
+   "maxElevationDeg": 21.350698331790607
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T07:09:25.128177Z",
+   "los": "2026-12-11T07:11:36.308395Z",
+   "maxElevationTime": "2026-12-11T07:10:30.776060Z",
+   "maxElevationDeg": 10.57016514188569
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T08:47:04.805748Z",
+   "los": "2026-12-11T08:56:21.327855Z",
+   "maxElevationTime": "2026-12-11T08:51:43.892788Z",
+   "maxElevationDeg": 31.34399883496114
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T10:26:35.118084Z",
+   "los": "2026-12-11T10:37:04.378843Z",
+   "maxElevationTime": "2026-12-11T10:31:50.513074Z",
+   "maxElevationDeg": 89.32692047753437
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T12:06:13.804947Z",
+   "los": "2026-12-11T12:15:47.616681Z",
+   "maxElevationTime": "2026-12-11T12:11:01.041168Z",
+   "maxElevationDeg": 37.88518042276127
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T13:45:32.741565Z",
+   "los": "2026-12-11T13:53:25.655315Z",
+   "maxElevationTime": "2026-12-11T13:49:29.273857Z",
+   "maxElevationDeg": 22.273249725548542
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T15:23:57.277553Z",
+   "los": "2026-12-11T15:31:15.416114Z",
+   "maxElevationTime": "2026-12-11T15:27:36.245828Z",
+   "maxElevationDeg": 19.667589365679973
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T17:01:31.684785Z",
+   "los": "2026-12-11T17:10:07.558028Z",
+   "maxElevationTime": "2026-12-11T17:05:49.324546Z",
+   "maxElevationDeg": 26.775323766175543
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T18:39:30.135539Z",
+   "los": "2026-12-11T18:49:38.871404Z",
+   "maxElevationTime": "2026-12-11T18:44:33.842119Z",
+   "maxElevationDeg": 53.87977599846535
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T20:18:59.212195Z",
+   "los": "2026-12-11T20:29:17.551106Z",
+   "maxElevationTime": "2026-12-11T20:24:07.440416Z",
+   "maxElevationDeg": 57.55955401685218
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T22:00:54.606222Z",
+   "los": "2026-12-11T22:08:30.247686Z",
+   "maxElevationTime": "2026-12-11T22:04:41.880709Z",
+   "maxElevationDeg": 19.949459154101575
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T08:17:21.570077Z",
+   "los": "2026-12-12T08:25:35.116143Z",
+   "maxElevationTime": "2026-12-12T08:21:28.967729Z",
+   "maxElevationDeg": 22.95775789391068
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T09:56:41.369857Z",
+   "los": "2026-12-12T10:07:06.030440Z",
+   "maxElevationTime": "2026-12-12T10:01:54.587028Z",
+   "maxElevationDeg": 66.56022490720459
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T11:36:20.561123Z",
+   "los": "2026-12-12T11:46:19.923392Z",
+   "maxElevationTime": "2026-12-12T11:41:20.721434Z",
+   "maxElevationDeg": 47.931968105480834
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T13:15:48.756673Z",
+   "los": "2026-12-12T13:24:10.582235Z",
+   "maxElevationTime": "2026-12-12T13:19:59.810753Z",
+   "maxElevationDeg": 25.094832002383978
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T14:54:32.800662Z",
+   "los": "2026-12-12T15:01:48.193835Z",
+   "maxElevationTime": "2026-12-12T14:58:10.401494Z",
+   "maxElevationDeg": 19.489636672148492
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T16:32:16.313497Z",
+   "los": "2026-12-12T16:40:21.634743Z",
+   "maxElevationTime": "2026-12-12T16:36:18.730529Z",
+   "maxElevationDeg": 23.396449350963287
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T18:09:59.177332Z",
+   "los": "2026-12-12T18:19:45.150415Z",
+   "maxElevationTime": "2026-12-12T18:14:51.712941Z",
+   "maxElevationDeg": 41.917911720191775
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T19:48:55.612684Z",
+   "los": "2026-12-12T19:59:24.335687Z",
+   "maxElevationTime": "2026-12-12T19:54:09.026353Z",
+   "maxElevationDeg": 78.84075159047731
+  },
+  {
+   "satellite": "SENTINEL-2A",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T21:29:59.216890Z",
+   "los": "2026-12-12T21:38:50.660235Z",
+   "maxElevationTime": "2026-12-12T21:34:24.241483Z",
+   "maxElevationDeg": 27.244149328207946
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T00:23:52.833924Z",
+   "los": "2026-12-11T00:31:06.267622Z",
+   "maxElevationTime": "2026-12-11T00:27:30.267185Z",
+   "maxElevationDeg": 18.886577371529263
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T02:02:11.735382Z",
+   "los": "2026-12-11T02:12:00.395999Z",
+   "maxElevationTime": "2026-12-11T02:07:06.805719Z",
+   "maxElevationDeg": 44.030400721201765
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T11:38:53.278742Z",
+   "los": "2026-12-11T11:46:42.099092Z",
+   "maxElevationTime": "2026-12-11T11:42:47.417162Z",
+   "maxElevationDeg": 21.997691316808833
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T13:17:06.661541Z",
+   "los": "2026-12-11T13:26:48.949954Z",
+   "maxElevationTime": "2026-12-11T13:21:56.588192Z",
+   "maxElevationDeg": 39.428713485630475
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T01:32:09.049244Z",
+   "los": "2026-12-12T01:42:33.771222Z",
+   "maxElevationTime": "2026-12-12T01:37:22.414794Z",
+   "maxElevationDeg": 87.08088756318745
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T11:11:45.181517Z",
+   "los": "2026-12-12T11:14:54.388779Z",
+   "maxElevationTime": "2026-12-12T11:13:19.763463Z",
+   "maxElevationDeg": 11.33075707188859
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T12:46:51.886030Z",
+   "los": "2026-12-12T12:57:16.321347Z",
+   "maxElevationTime": "2026-12-12T12:52:02.923852Z",
+   "maxElevationDeg": 79.72305392351797
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T00:06:14.981203Z",
+   "los": "2026-12-11T00:12:04.126322Z",
+   "maxElevationTime": "2026-12-11T00:09:09.456821Z",
+   "maxElevationDeg": 14.779047055310347
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T06:54:18.089725Z",
+   "los": "2026-12-11T07:00:26.590201Z",
+   "maxElevationTime": "2026-12-11T06:57:22.544206Z",
+   "maxElevationDeg": 15.476939283911914
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T08:34:15.734723Z",
+   "los": "2026-12-11T08:43:01.111797Z",
+   "maxElevationTime": "2026-12-11T08:38:38.827442Z",
+   "maxElevationDeg": 26.288224070878982
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T10:14:13.903235Z",
+   "los": "2026-12-11T10:24:18.850547Z",
+   "maxElevationTime": "2026-12-11T10:19:16.886625Z",
+   "maxElevationDeg": 46.454278411483784
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T11:54:04.606569Z",
+   "los": "2026-12-11T12:04:34.328037Z",
+   "maxElevationTime": "2026-12-11T11:59:19.888021Z",
+   "maxElevationDeg": 78.89679540233465
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T13:33:42.679434Z",
+   "los": "2026-12-11T13:44:08.265902Z",
+   "maxElevationTime": "2026-12-11T13:38:55.748104Z",
+   "maxElevationDeg": 72.94263505628037
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T15:13:06.348032Z",
+   "los": "2026-12-11T15:23:25.386075Z",
+   "maxElevationTime": "2026-12-11T15:18:15.775684Z",
+   "maxElevationDeg": 62.78776163577105
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T16:52:22.860524Z",
+   "los": "2026-12-11T17:02:46.579007Z",
+   "maxElevationTime": "2026-12-11T16:57:34.446200Z",
+   "maxElevationDeg": 69.36239919071556
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T18:31:51.261826Z",
+   "los": "2026-12-11T18:42:21.594758Z",
+   "maxElevationTime": "2026-12-11T18:37:06.008862Z",
+   "maxElevationDeg": 85.94107960549604
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T20:11:56.240641Z",
+   "los": "2026-12-11T20:22:10.041697Z",
+   "maxElevationTime": "2026-12-11T20:17:02.677361Z",
+   "maxElevationDeg": 52.32587601999097
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T21:52:59.665528Z",
+   "los": "2026-12-11T22:02:07.169619Z",
+   "maxElevationTime": "2026-12-11T21:57:33.046342Z",
+   "maxElevationDeg": 29.507156675888737
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T23:35:17.232881Z",
+   "los": "2026-12-11T23:42:06.014771Z",
+   "maxElevationTime": "2026-12-11T23:38:41.413427Z",
+   "maxElevationDeg": 17.201010771413284
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T01:19:11.577581Z",
+   "los": "2026-12-12T01:21:40.661986Z",
+   "maxElevationTime": "2026-12-12T01:20:26.195201Z",
+   "maxElevationDeg": 10.73718704034212
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T06:24:21.586212Z",
+   "los": "2026-12-12T06:29:22.839054Z",
+   "maxElevationTime": "2026-12-12T06:26:52.239067Z",
+   "maxElevationDeg": 13.362016758496168
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T08:04:15.730365Z",
+   "los": "2026-12-12T08:12:23.273365Z",
+   "maxElevationTime": "2026-12-12T08:08:19.831193Z",
+   "maxElevationDeg": 22.314240890158953
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T09:44:14.852402Z",
+   "los": "2026-12-12T09:54:02.745250Z",
+   "maxElevationTime": "2026-12-12T09:49:09.199266Z",
+   "maxElevationDeg": 39.062626563404905
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T11:24:08.418283Z",
+   "los": "2026-12-12T11:34:35.003579Z",
+   "maxElevationTime": "2026-12-12T11:29:22.152570Z",
+   "maxElevationDeg": 68.40572853804868
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T13:03:50.698166Z",
+   "los": "2026-12-12T13:14:18.910932Z",
+   "maxElevationTime": "2026-12-12T13:09:05.024162Z",
+   "maxElevationDeg": 79.59675045021284
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T14:43:18.460365Z",
+   "los": "2026-12-12T14:53:38.488746Z",
+   "maxElevationTime": "2026-12-12T14:48:28.444401Z",
+   "maxElevationDeg": 64.0198724269587
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T16:22:35.633887Z",
+   "los": "2026-12-12T16:32:56.867532Z",
+   "maxElevationTime": "2026-12-12T16:27:46.210195Z",
+   "maxElevationDeg": 65.59984305939001
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T18:01:57.934357Z",
+   "los": "2026-12-12T18:12:27.427221Z",
+   "maxElevationTime": "2026-12-12T18:07:12.344561Z",
+   "maxElevationDeg": 84.77151914855418
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T19:41:49.381803Z",
+   "los": "2026-12-12T19:52:12.243321Z",
+   "maxElevationTime": "2026-12-12T19:47:00.418257Z",
+   "maxElevationDeg": 61.83180691047232
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T21:22:33.355458Z",
+   "los": "2026-12-12T21:32:07.381674Z",
+   "maxElevationTime": "2026-12-12T21:27:19.930769Z",
+   "maxElevationDeg": 34.973533568280175
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T23:04:27.357821Z",
+   "los": "2026-12-12T23:12:06.691640Z",
+   "maxElevationTime": "2026-12-12T23:08:16.762692Z",
+   "maxElevationDeg": 20.12744384418529
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T08:11:09.705629Z",
+   "los": "2026-12-11T08:21:05.933012Z",
+   "maxElevationTime": "2026-12-11T08:16:07.637547Z",
+   "maxElevationDeg": 48.085059799354276
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T09:53:53.152101Z",
+   "los": "2026-12-11T09:57:19.078323Z",
+   "maxElevationTime": "2026-12-11T09:55:36.033740Z",
+   "maxElevationDeg": 11.53017203151333
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T20:35:07.594832Z",
+   "los": "2026-12-11T20:45:04.121912Z",
+   "maxElevationTime": "2026-12-11T20:40:06.210754Z",
+   "maxElevationDeg": 46.86728278861286
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T22:16:57.260546Z",
+   "los": "2026-12-11T22:21:13.534352Z",
+   "maxElevationTime": "2026-12-11T22:19:05.203727Z",
+   "maxElevationDeg": 12.543068437381615
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T07:42:31.300626Z",
+   "los": "2026-12-12T07:50:24.742033Z",
+   "maxElevationTime": "2026-12-12T07:46:27.996345Z",
+   "maxElevationDeg": 22.363680390294046
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T09:21:22.543128Z",
+   "los": "2026-12-12T09:29:58.810213Z",
+   "maxElevationTime": "2026-12-12T09:25:40.107694Z",
+   "maxElevationDeg": 26.381459666008038
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T20:06:19.957452Z",
+   "los": "2026-12-12T20:14:06.501894Z",
+   "maxElevationTime": "2026-12-12T20:10:13.677367Z",
+   "maxElevationDeg": 21.389379737379787
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T21:45:10.653266Z",
+   "los": "2026-12-12T21:53:49.961815Z",
+   "maxElevationTime": "2026-12-12T21:49:30.312247Z",
+   "maxElevationDeg": 27.38109091149446
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T08:37:10.541580Z",
+   "los": "2026-12-11T08:46:08.848940Z",
+   "maxElevationTime": "2026-12-11T08:41:40.448746Z",
+   "maxElevationDeg": 28.23648450330561
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T10:16:37.955602Z",
+   "los": "2026-12-11T10:27:07.049393Z",
+   "maxElevationTime": "2026-12-11T10:21:53.402090Z",
+   "maxElevationDeg": 81.50329095389743
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T11:56:17.025565Z",
+   "los": "2026-12-11T12:06:00.042761Z",
+   "maxElevationTime": "2026-12-11T12:01:08.906017Z",
+   "maxElevationDeg": 40.8289984366228
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T13:35:39.391293Z",
+   "los": "2026-12-11T13:43:41.587914Z",
+   "maxElevationTime": "2026-12-11T13:39:40.531446Z",
+   "maxElevationDeg": 23.0979099984849
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T15:14:10.574841Z",
+   "los": "2026-12-11T15:21:26.635562Z",
+   "maxElevationTime": "2026-12-11T15:17:48.634290Z",
+   "maxElevationDeg": 19.532062372541695
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T16:51:47.250296Z",
+   "los": "2026-12-11T17:00:12.801527Z",
+   "maxElevationTime": "2026-12-11T16:55:59.903563Z",
+   "maxElevationDeg": 25.5170318113411
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T18:29:39.846325Z",
+   "los": "2026-12-11T18:39:41.843945Z",
+   "maxElevationTime": "2026-12-11T18:34:40.349945Z",
+   "maxElevationDeg": 49.401777632580085
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T20:08:57.643420Z",
+   "los": "2026-12-11T20:19:20.936599Z",
+   "maxElevationTime": "2026-12-11T20:14:08.293757Z",
+   "maxElevationDeg": 64.09692711685649
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T21:50:34.724491Z",
+   "los": "2026-12-11T21:58:39.171511Z",
+   "maxElevationTime": "2026-12-11T21:54:36.174841Z",
+   "maxElevationDeg": 22.13170256114217
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T08:07:30.154174Z",
+   "los": "2026-12-12T08:15:16.235734Z",
+   "maxElevationTime": "2026-12-12T08:11:23.714243Z",
+   "maxElevationDeg": 20.683651131703638
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T09:46:44.847001Z",
+   "los": "2026-12-12T09:57:05.107005Z",
+   "maxElevationTime": "2026-12-12T09:51:55.892749Z",
+   "maxElevationDeg": 59.75780860307594
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T11:26:23.697412Z",
+   "los": "2026-12-12T11:36:30.211242Z",
+   "maxElevationTime": "2026-12-12T11:31:27.455451Z",
+   "maxElevationDeg": 52.26881488084484
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T13:05:54.228657Z",
+   "los": "2026-12-12T13:14:26.572931Z",
+   "maxElevationTime": "2026-12-12T13:10:10.615880Z",
+   "maxElevationDeg": 26.3272082200557
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T14:44:44.321698Z",
+   "los": "2026-12-12T14:52:01.725763Z",
+   "maxElevationTime": "2026-12-12T14:48:23.016106Z",
+   "maxElevationDeg": 19.61788766571198
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T16:22:32.389205Z",
+   "los": "2026-12-12T16:30:28.574915Z",
+   "maxElevationTime": "2026-12-12T16:26:30.440419Z",
+   "maxElevationDeg": 22.55637289603758
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T18:00:11.591301Z",
+   "los": "2026-12-12T18:09:48.735505Z",
+   "maxElevationTime": "2026-12-12T18:04:59.804021Z",
+   "maxElevationDeg": 38.88540491109783
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T19:38:58.218861Z",
+   "los": "2026-12-12T19:49:27.594124Z",
+   "maxElevationTime": "2026-12-12T19:44:11.915369Z",
+   "maxElevationDeg": 86.56707450934209
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T21:19:46.512428Z",
+   "los": "2026-12-12T21:28:56.919742Z",
+   "maxElevationTime": "2026-12-12T21:24:21.023592Z",
+   "maxElevationDeg": 30.209576708870728
+  },
+  {
+   "satellite": "SENTINEL-2B",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T23:05:07.321555Z",
+   "los": "2026-12-12T23:06:05.781105Z",
+   "maxElevationTime": "2026-12-12T23:05:36.628377Z",
+   "maxElevationDeg": 10.110967580625715
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T00:17:14.834836Z",
+   "los": "2026-12-11T00:24:37.199727Z",
+   "maxElevationTime": "2026-12-11T00:20:56.752723Z",
+   "maxElevationDeg": 22.16371188912205
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T01:54:27.961314Z",
+   "los": "2026-12-11T02:02:51.976685Z",
+   "maxElevationTime": "2026-12-11T01:58:40.506232Z",
+   "maxElevationDeg": 31.971322036206757
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T11:20:54.474454Z",
+   "los": "2026-12-11T11:27:23.274438Z",
+   "maxElevationTime": "2026-12-11T11:24:08.556685Z",
+   "maxElevationDeg": 18.529586940230935
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T12:57:05.632288Z",
+   "los": "2026-12-11T13:06:01.442538Z",
+   "maxElevationTime": "2026-12-11T13:01:32.524906Z",
+   "maxElevationDeg": 39.92884135281085
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T00:59:07.897608Z",
+   "los": "2026-12-12T01:08:34.300490Z",
+   "maxElevationTime": "2026-12-12T01:03:52.103067Z",
+   "maxElevationDeg": 64.87545119408479
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T02:39:15.191075Z",
+   "los": "2026-12-12T02:42:45.426105Z",
+   "maxElevationTime": "2026-12-12T02:41:00.287628Z",
+   "maxElevationDeg": 11.929797304761257
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T12:02:00.929312Z",
+   "los": "2026-12-12T12:11:11.695627Z",
+   "maxElevationTime": "2026-12-12T12:06:35.674191Z",
+   "maxElevationDeg": 50.21555820898273
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T13:42:07.417111Z",
+   "los": "2026-12-12T13:47:02.151541Z",
+   "maxElevationTime": "2026-12-12T13:44:34.322128Z",
+   "maxElevationDeg": 13.9449632012863
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T00:01:04.659410Z",
+   "los": "2026-12-11T00:05:09.875058Z",
+   "maxElevationTime": "2026-12-11T00:03:07.240761Z",
+   "maxElevationDeg": 12.483352138965891
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T06:41:18.965727Z",
+   "los": "2026-12-11T06:46:28.002393Z",
+   "maxElevationTime": "2026-12-11T06:43:53.587299Z",
+   "maxElevationDeg": 14.255333158440092
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T08:19:21.372646Z",
+   "los": "2026-12-11T08:27:15.340463Z",
+   "maxElevationTime": "2026-12-11T08:23:18.712095Z",
+   "maxElevationDeg": 24.906276087113064
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T09:57:30.505620Z",
+   "los": "2026-12-11T10:06:43.900043Z",
+   "maxElevationTime": "2026-12-11T10:02:07.601079Z",
+   "maxElevationDeg": 45.47525756363167
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T11:35:34.564229Z",
+   "los": "2026-12-11T11:45:11.493347Z",
+   "maxElevationTime": "2026-12-11T11:40:23.366525Z",
+   "maxElevationDeg": 80.6293646731838
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T13:13:27.340180Z",
+   "los": "2026-12-11T13:22:58.615979Z",
+   "maxElevationTime": "2026-12-11T13:18:13.122215Z",
+   "maxElevationDeg": 68.69078397216195
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T14:51:06.024395Z",
+   "los": "2026-12-11T15:00:29.390722Z",
+   "maxElevationTime": "2026-12-11T14:55:47.761109Z",
+   "maxElevationDeg": 57.66385569949109
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T16:28:36.308615Z",
+   "los": "2026-12-11T16:38:04.295879Z",
+   "maxElevationTime": "2026-12-11T16:33:20.176921Z",
+   "maxElevationDeg": 63.30113513175806
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T18:06:15.774118Z",
+   "los": "2026-12-11T18:15:52.736428Z",
+   "maxElevationTime": "2026-12-11T18:11:03.930430Z",
+   "maxElevationDeg": 87.95312590242688
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T19:44:28.379854Z",
+   "los": "2026-12-11T19:53:53.868358Z",
+   "maxElevationTime": "2026-12-11T19:49:10.581341Z",
+   "maxElevationDeg": 55.02300786951771
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T21:23:36.122488Z",
+   "los": "2026-12-11T21:32:02.236178Z",
+   "maxElevationTime": "2026-12-11T21:27:48.799653Z",
+   "maxElevationDeg": 29.880820251372878
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T23:03:56.709627Z",
+   "los": "2026-12-11T23:10:09.000506Z",
+   "maxElevationTime": "2026-12-11T23:07:02.586832Z",
+   "maxElevationDeg": 16.869059315385623
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T00:46:32.637935Z",
+   "los": "2026-12-12T00:47:10.294419Z",
+   "maxElevationTime": "2026-12-12T00:46:51.498263Z",
+   "maxElevationDeg": 10.052431643637531
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T05:46:36.476511Z",
+   "los": "2026-12-12T05:48:50.164179Z",
+   "maxElevationTime": "2026-12-12T05:47:43.375685Z",
+   "maxElevationDeg": 10.681850210935295
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T07:24:10.400301Z",
+   "los": "2026-12-12T07:30:45.083737Z",
+   "maxElevationTime": "2026-12-12T07:27:27.841113Z",
+   "maxElevationDeg": 18.09980939685573
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T09:02:18.169935Z",
+   "los": "2026-12-12T09:10:55.399718Z",
+   "maxElevationTime": "2026-12-12T09:06:37.182169Z",
+   "maxElevationDeg": 32.24298202026704
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T10:40:25.995050Z",
+   "los": "2026-12-12T10:49:55.071142Z",
+   "maxElevationTime": "2026-12-12T10:45:10.954397Z",
+   "maxElevationDeg": 59.400729610481164
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T12:18:25.753099Z",
+   "los": "2026-12-12T12:28:02.143173Z",
+   "maxElevationTime": "2026-12-12T12:23:14.270665Z",
+   "maxElevationDeg": 83.66661052002767
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T13:56:12.387382Z",
+   "los": "2026-12-12T14:05:39.125326Z",
+   "maxElevationTime": "2026-12-12T14:00:55.801053Z",
+   "maxElevationDeg": 61.634835576971135
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T15:33:45.964925Z",
+   "los": "2026-12-12T15:43:09.736561Z",
+   "maxElevationTime": "2026-12-12T15:38:27.772329Z",
+   "maxElevationDeg": 58.10398627902559
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T17:11:17.501845Z",
+   "los": "2026-12-12T17:20:50.144202Z",
+   "maxElevationTime": "2026-12-12T17:16:03.522784Z",
+   "maxElevationDeg": 71.48246794934227
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T18:49:08.498566Z",
+   "los": "2026-12-12T18:58:44.604111Z",
+   "maxElevationTime": "2026-12-12T18:53:56.168420Z",
+   "maxElevationDeg": 75.72498582647981
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T20:27:42.797204Z",
+   "los": "2026-12-12T20:36:49.723146Z",
+   "maxElevationTime": "2026-12-12T20:32:15.713125Z",
+   "maxElevationDeg": 42.03693805390772
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T22:07:20.323382Z",
+   "los": "2026-12-12T22:14:58.871207Z",
+   "maxElevationTime": "2026-12-12T22:11:09.270440Z",
+   "maxElevationDeg": 23.142243292851365
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T23:48:19.736180Z",
+   "los": "2026-12-12T23:52:58.295039Z",
+   "maxElevationTime": "2026-12-12T23:50:38.841400Z",
+   "maxElevationDeg": 13.32398697981403
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T07:56:35.893470Z",
+   "los": "2026-12-11T08:05:42.415591Z",
+   "maxElevationTime": "2026-12-11T08:01:08.880322Z",
+   "maxElevationDeg": 47.900380948216906
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T20:07:37.150193Z",
+   "los": "2026-12-11T20:16:07.009629Z",
+   "maxElevationTime": "2026-12-11T20:11:52.425091Z",
+   "maxElevationDeg": 32.687007906040336
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T21:46:36.078310Z",
+   "los": "2026-12-11T21:51:55.237352Z",
+   "maxElevationTime": "2026-12-11T21:49:15.504160Z",
+   "maxElevationDeg": 15.01774729338058
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T07:06:15.563323Z",
+   "los": "2026-12-12T07:06:52.612649Z",
+   "maxElevationTime": "2026-12-12T07:06:34.037815Z",
+   "maxElevationDeg": 10.055469171590966
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T08:39:15.548305Z",
+   "los": "2026-12-12T08:48:24.007491Z",
+   "maxElevationTime": "2026-12-12T08:43:49.336118Z",
+   "maxElevationDeg": 47.78612270726247
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T20:49:52.341230Z",
+   "los": "2026-12-12T20:59:18.819348Z",
+   "maxElevationTime": "2026-12-12T20:54:35.770914Z",
+   "maxElevationDeg": 71.01860297975907
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T08:22:11.398922Z",
+   "los": "2026-12-11T08:30:20.323246Z",
+   "maxElevationTime": "2026-12-11T08:26:16.556514Z",
+   "maxElevationDeg": 27.11885901101685
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T09:59:52.302396Z",
+   "los": "2026-12-11T10:09:28.554712Z",
+   "maxElevationTime": "2026-12-11T10:04:41.214126Z",
+   "maxElevationDeg": 84.25439418118064
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T11:37:49.053542Z",
+   "los": "2026-12-11T11:46:33.135028Z",
+   "maxElevationTime": "2026-12-11T11:42:11.407017Z",
+   "maxElevationDeg": 36.599440636252496
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T13:15:34.160896Z",
+   "los": "2026-12-11T13:22:24.820749Z",
+   "maxElevationTime": "2026-12-11T13:18:59.584083Z",
+   "maxElevationDeg": 19.96528817919218
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T14:52:28.930242Z",
+   "los": "2026-12-11T14:58:19.814116Z",
+   "maxElevationTime": "2026-12-11T14:55:24.419051Z",
+   "maxElevationDeg": 16.392806652199553
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T16:28:17.789102Z",
+   "los": "2026-12-11T16:35:24.410646Z",
+   "maxElevationTime": "2026-12-11T16:31:51.032484Z",
+   "maxElevationDeg": 21.23971781119499
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T18:04:16.000034Z",
+   "los": "2026-12-11T18:13:13.010599Z",
+   "maxElevationTime": "2026-12-11T18:08:44.100249Z",
+   "maxElevationDeg": 41.16726294202271
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T19:41:34.973955Z",
+   "los": "2026-12-11T19:51:09.313950Z",
+   "maxElevationTime": "2026-12-11T19:46:21.184513Z",
+   "maxElevationDeg": 72.49452844143907
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T21:21:05.616807Z",
+   "los": "2026-12-11T21:28:44.435078Z",
+   "maxElevationTime": "2026-12-11T21:24:54.512085Z",
+   "maxElevationDeg": 23.283148575935005
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T07:27:48.552930Z",
+   "los": "2026-12-12T07:33:06.805438Z",
+   "maxElevationTime": "2026-12-12T07:30:27.908614Z",
+   "maxElevationDeg": 14.60313282230514
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T09:04:51.378518Z",
+   "los": "2026-12-12T09:14:01.670283Z",
+   "maxElevationTime": "2026-12-12T09:09:27.245901Z",
+   "maxElevationDeg": 44.30911330375841
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T10:42:43.335001Z",
+   "los": "2026-12-12T10:52:09.363192Z",
+   "maxElevationTime": "2026-12-12T10:47:27.005359Z",
+   "maxElevationDeg": 61.7058305212696
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T12:20:38.415989Z",
+   "los": "2026-12-12T12:28:35.077575Z",
+   "maxElevationTime": "2026-12-12T12:24:36.968346Z",
+   "maxElevationDeg": 26.767471722796174
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T13:58:07.388689Z",
+   "los": "2026-12-12T14:04:16.708553Z",
+   "maxElevationTime": "2026-12-12T14:01:12.029369Z",
+   "maxElevationDeg": 17.334316318129645
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T15:34:29.199050Z",
+   "los": "2026-12-12T15:40:39.664915Z",
+   "maxElevationTime": "2026-12-12T15:37:34.419007Z",
+   "maxElevationDeg": 17.396543584890185
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T17:10:10.910293Z",
+   "los": "2026-12-12T17:18:09.371508Z",
+   "maxElevationTime": "2026-12-12T17:14:09.924647Z",
+   "maxElevationDeg": 27.029154517206734
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T18:46:37.842131Z",
+   "los": "2026-12-12T18:56:04.581724Z",
+   "maxElevationTime": "2026-12-12T18:51:20.554578Z",
+   "maxElevationDeg": 62.699565471644355
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T20:24:47.475001Z",
+   "los": "2026-12-12T20:33:56.293831Z",
+   "maxElevationTime": "2026-12-12T20:29:20.980981Z",
+   "maxElevationDeg": 43.51947093413611
+  },
+  {
+   "satellite": "LANDSAT 8",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T22:05:46.289975Z",
+   "los": "2026-12-12T22:10:57.152059Z",
+   "maxElevationTime": "2026-12-12T22:08:21.429749Z",
+   "maxElevationDeg": 14.34410964747868
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T01:05:16.760222Z",
+   "los": "2026-12-11T01:14:47.368070Z",
+   "maxElevationTime": "2026-12-11T01:10:02.968205Z",
+   "maxElevationDeg": 76.11331127174074
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T02:46:37.060173Z",
+   "los": "2026-12-11T02:47:35.175810Z",
+   "maxElevationTime": "2026-12-11T02:47:06.039738Z",
+   "maxElevationDeg": 10.136377436773035
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T12:08:05.738076Z",
+   "los": "2026-12-11T12:17:25.945618Z",
+   "maxElevationTime": "2026-12-11T12:12:44.983151Z",
+   "maxElevationDeg": 58.87685248923087
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-11T13:49:05.571109Z",
+   "los": "2026-12-11T13:52:32.498572Z",
+   "maxElevationTime": "2026-12-11T13:50:48.744156Z",
+   "maxElevationDeg": 11.773896016054389
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T00:11:29.281208Z",
+   "los": "2026-12-12T00:18:14.284322Z",
+   "maxElevationTime": "2026-12-12T00:14:52.334502Z",
+   "maxElevationDeg": 19.15461354294047
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T01:48:19.169470Z",
+   "los": "2026-12-12T01:57:01.689307Z",
+   "maxElevationTime": "2026-12-12T01:52:40.978631Z",
+   "maxElevationDeg": 36.84212590318709
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T11:15:18.412226Z",
+   "los": "2026-12-12T11:21:03.320514Z",
+   "maxElevationTime": "2026-12-12T11:18:10.585261Z",
+   "maxElevationDeg": 16.140784089885162
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "tokyo",
+   "aos": "2026-12-12T12:50:56.031799Z",
+   "los": "2026-12-12T13:00:05.130812Z",
+   "maxElevationTime": "2026-12-12T12:55:29.440454Z",
+   "maxElevationDeg": 46.63061175078827
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T05:52:41.526714Z",
+   "los": "2026-12-11T05:55:23.924505Z",
+   "maxElevationTime": "2026-12-11T05:54:02.688454Z",
+   "maxElevationDeg": 11.021646007543005
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T07:30:22.424918Z",
+   "los": "2026-12-11T07:37:07.667540Z",
+   "maxElevationTime": "2026-12-11T07:33:45.375376Z",
+   "maxElevationDeg": 18.75375388708953
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T09:08:30.610481Z",
+   "los": "2026-12-11T09:17:12.979404Z",
+   "maxElevationTime": "2026-12-11T09:12:52.271142Z",
+   "maxElevationDeg": 33.50202520124077
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T10:46:38.138958Z",
+   "los": "2026-12-11T10:56:08.736707Z",
+   "maxElevationTime": "2026-12-11T10:51:23.820289Z",
+   "maxElevationDeg": 61.676033012816596
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T12:24:37.189105Z",
+   "los": "2026-12-11T12:34:13.185015Z",
+   "maxElevationTime": "2026-12-11T12:29:25.580419Z",
+   "maxElevationDeg": 81.63299753121353
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T14:02:22.875857Z",
+   "los": "2026-12-11T14:11:49.101553Z",
+   "maxElevationTime": "2026-12-11T14:07:06.221574Z",
+   "maxElevationDeg": 60.90480669867546
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T15:39:55.862859Z",
+   "los": "2026-12-11T15:49:19.954508Z",
+   "maxElevationTime": "2026-12-11T15:44:37.748274Z",
+   "maxElevationDeg": 58.40567240189816
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T17:17:27.900318Z",
+   "los": "2026-12-11T17:27:01.249130Z",
+   "maxElevationTime": "2026-12-11T17:22:14.387881Z",
+   "maxElevationDeg": 72.97983245718827
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T18:55:20.931871Z",
+   "los": "2026-12-11T19:04:56.549790Z",
+   "maxElevationTime": "2026-12-11T19:00:08.367407Z",
+   "maxElevationDeg": 73.306783364136
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T20:33:58.685087Z",
+   "los": "2026-12-11T20:43:02.133517Z",
+   "maxElevationTime": "2026-12-11T20:38:29.912785Z",
+   "maxElevationDeg": 40.447737034135514
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T22:13:40.747068Z",
+   "los": "2026-12-11T22:21:11.267980Z",
+   "maxElevationTime": "2026-12-11T22:17:25.693222Z",
+   "maxElevationDeg": 22.32903284565792
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-11T23:54:46.426378Z",
+   "los": "2026-12-11T23:59:08.912703Z",
+   "maxElevationTime": "2026-12-11T23:56:57.487224Z",
+   "maxElevationDeg": 12.896256960840983
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T06:35:16.807684Z",
+   "los": "2026-12-12T06:40:11.649858Z",
+   "maxElevationTime": "2026-12-12T06:37:44.278298Z",
+   "maxElevationDeg": 13.79891799375998
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T08:13:17.926136Z",
+   "los": "2026-12-12T08:21:04.688239Z",
+   "maxElevationTime": "2026-12-12T08:17:11.626136Z",
+   "maxElevationDeg": 24.03926454936168
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T09:51:27.101596Z",
+   "los": "2026-12-12T10:00:37.526653Z",
+   "maxElevationTime": "2026-12-12T09:56:02.738162Z",
+   "maxElevationDeg": 43.78497335872959
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T11:29:31.679132Z",
+   "los": "2026-12-12T11:39:08.322354Z",
+   "maxElevationTime": "2026-12-12T11:34:20.504361Z",
+   "maxElevationDeg": 78.27481394305983
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T13:07:25.297807Z",
+   "los": "2026-12-12T13:16:57.283519Z",
+   "maxElevationTime": "2026-12-12T13:12:11.593900Z",
+   "maxElevationDeg": 69.98566730561532
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T14:45:04.794812Z",
+   "los": "2026-12-12T14:54:28.360252Z",
+   "maxElevationTime": "2026-12-12T14:49:46.677410Z",
+   "maxElevationDeg": 57.83181321143448
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T16:22:35.199892Z",
+   "los": "2026-12-12T16:32:02.599993Z",
+   "maxElevationTime": "2026-12-12T16:27:18.648687Z",
+   "maxElevationDeg": 62.43936521057446
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T18:00:13.400223Z",
+   "los": "2026-12-12T18:09:50.156580Z",
+   "maxElevationTime": "2026-12-12T18:05:01.512843Z",
+   "maxElevationDeg": 85.81533669011499
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T19:38:23.243714Z",
+   "los": "2026-12-12T19:47:50.621968Z",
+   "maxElevationTime": "2026-12-12T19:43:06.385369Z",
+   "maxElevationDeg": 57.13577915673331
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T21:17:27.007532Z",
+   "los": "2026-12-12T21:25:58.767419Z",
+   "maxElevationTime": "2026-12-12T21:21:42.380639Z",
+   "maxElevationDeg": 31.012570692470444
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "svalbard",
+   "aos": "2026-12-12T22:57:42.534549Z",
+   "los": "2026-12-12T23:04:06.077550Z",
+   "maxElevationTime": "2026-12-12T23:00:54.167064Z",
+   "maxElevationDeg": 17.460771090159113
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T07:10:47.811776Z",
+   "los": "2026-12-11T07:14:34.407207Z",
+   "maxElevationTime": "2026-12-11T07:12:41.123774Z",
+   "maxElevationDeg": 12.265463962209118
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T08:45:34.127543Z",
+   "los": "2026-12-11T08:54:27.225798Z",
+   "maxElevationTime": "2026-12-11T08:50:00.201296Z",
+   "maxElevationDeg": 39.79434307106261
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-11T20:56:05.828844Z",
+   "los": "2026-12-11T21:05:25.024483Z",
+   "maxElevationTime": "2026-12-11T21:00:45.524571Z",
+   "maxElevationDeg": 58.90140163657277
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T07:50:43.202364Z",
+   "los": "2026-12-12T07:59:34.328109Z",
+   "maxElevationTime": "2026-12-12T07:55:08.685816Z",
+   "maxElevationDeg": 40.13867267824158
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T09:31:13.065292Z",
+   "los": "2026-12-12T09:34:29.564005Z",
+   "maxElevationTime": "2026-12-12T09:32:51.105436Z",
+   "maxElevationDeg": 11.612001735690743
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T20:01:47.734668Z",
+   "los": "2026-12-12T20:09:51.677164Z",
+   "maxElevationTime": "2026-12-12T20:05:50.007584Z",
+   "maxElevationDeg": 27.613462508337037
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "hawaii",
+   "aos": "2026-12-12T21:40:08.322015Z",
+   "los": "2026-12-12T21:46:25.081629Z",
+   "maxElevationTime": "2026-12-12T21:43:16.643504Z",
+   "maxElevationDeg": 17.77620802948176
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T07:33:52.017142Z",
+   "los": "2026-12-11T07:39:38.282896Z",
+   "maxElevationTime": "2026-12-11T07:36:45.442876Z",
+   "maxElevationDeg": 15.69722990841142
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T09:11:02.095437Z",
+   "los": "2026-12-11T09:20:17.958928Z",
+   "maxElevationTime": "2026-12-11T09:15:40.778738Z",
+   "maxElevationDeg": 47.7091350213464
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T10:48:55.055938Z",
+   "los": "2026-12-11T10:58:17.798289Z",
+   "maxElevationTime": "2026-12-11T10:53:36.981264Z",
+   "maxElevationDeg": 57.824976491278726
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T12:26:49.473883Z",
+   "los": "2026-12-11T12:34:38.727102Z",
+   "maxElevationTime": "2026-12-11T12:30:44.276553Z",
+   "maxElevationDeg": 25.741990454999296
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T14:04:15.381744Z",
+   "los": "2026-12-11T14:10:20.322674Z",
+   "maxElevationTime": "2026-12-11T14:07:17.781479Z",
+   "maxElevationDeg": 17.098206064599374
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T15:40:32.591929Z",
+   "los": "2026-12-11T15:46:47.986956Z",
+   "maxElevationTime": "2026-12-11T15:43:40.171117Z",
+   "maxElevationDeg": 17.67135871018914
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T17:16:14.745616Z",
+   "los": "2026-12-11T17:24:20.531917Z",
+   "maxElevationTime": "2026-12-11T17:20:17.455182Z",
+   "maxElevationDeg": 28.15142920658755
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T18:52:46.720959Z",
+   "los": "2026-12-11T19:02:16.277113Z",
+   "maxElevationTime": "2026-12-11T18:57:30.752772Z",
+   "maxElevationDeg": 66.9397476301659
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T20:31:04.440488Z",
+   "los": "2026-12-11T20:40:06.859272Z",
+   "maxElevationTime": "2026-12-11T20:35:34.736025Z",
+   "maxElevationDeg": 40.47835318931829
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-11T22:12:20.454122Z",
+   "los": "2026-12-11T22:16:58.680172Z",
+   "maxElevationTime": "2026-12-11T22:14:39.408669Z",
+   "maxElevationDeg": 13.33199642777711
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T08:16:11.275910Z",
+   "los": "2026-12-12T08:24:07.757494Z",
+   "maxElevationTime": "2026-12-12T08:20:10.137459Z",
+   "maxElevationDeg": 25.362580298214702
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T09:53:49.804222Z",
+   "los": "2026-12-12T10:03:25.595144Z",
+   "maxElevationTime": "2026-12-12T09:58:38.574371Z",
+   "maxElevationDeg": 79.02452192133678
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T11:31:46.426138Z",
+   "los": "2026-12-12T11:40:36.389186Z",
+   "maxElevationTime": "2026-12-12T11:36:11.879456Z",
+   "maxElevationDeg": 38.49502512112513
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T13:09:33.180396Z",
+   "los": "2026-12-12T13:16:30.735403Z",
+   "maxElevationTime": "2026-12-12T13:13:02.057316Z",
+   "maxElevationDeg": 20.494104866056848
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T14:46:32.345171Z",
+   "los": "2026-12-12T14:52:22.804264Z",
+   "maxElevationTime": "2026-12-12T14:49:27.559148Z",
+   "maxElevationDeg": 16.371634742524048
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T16:22:23.662678Z",
+   "los": "2026-12-12T16:29:23.171849Z",
+   "maxElevationTime": "2026-12-12T16:25:53.283348Z",
+   "maxElevationDeg": 20.646703863746716
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T17:58:18.797546Z",
+   "los": "2026-12-12T18:07:10.318179Z",
+   "maxElevationTime": "2026-12-12T18:02:44.128032Z",
+   "maxElevationDeg": 39.04082617673415
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T19:35:31.307571Z",
+   "los": "2026-12-12T19:45:06.884655Z",
+   "maxElevationTime": "2026-12-12T19:40:18.322309Z",
+   "maxElevationDeg": 77.61554819764842
+  },
+  {
+   "satellite": "LANDSAT 9",
+   "stationId": "kiruna",
+   "aos": "2026-12-12T21:14:51.800769Z",
+   "los": "2026-12-12T21:22:44.752459Z",
+   "maxElevationTime": "2026-12-12T21:18:47.648454Z",
+   "maxElevationDeg": 24.906057197783177
+  }
+ ]
+}
