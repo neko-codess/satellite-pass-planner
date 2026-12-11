@@ -92,3 +92,14 @@ The developer has been taught these ideas:
 - **TEME vs ECEF:** they are related by a rotation through sidereal time (GMST). Time bugs become position bugs.
 - **Elevation, passes, AOS/LOS**, and why the minimum elevation is above 0°.
 - **Off-nadir angle**, and why it limits imaging (the image gets distorted and the signal passes through more atmosphere).
+
+## 8. Status update (2026-12-11)
+
+The developer asked Claude to build the whole project in one day and make the decisions, including the parts originally reserved for the developer (pass finder, errgroup code). Done and pushed to `neko-codess/satellite-pass-planner`, CI green:
+
+- Orbit service: window finder (step + bisection), passes, imaging access, tracks, errgroup fan-out, gRPC server, golden tests vs skyfield, benchmark.
+- API service: REST, memory repo, gRPC client, CelesTrak with snapshot fallback, cache, middleware, greedy planner.
+- Frontend: map (Deck.gl overlay on MapLibre), D3 timeline with conflicts, tables, forms, plan view; Vitest + MSW and Playwright tests.
+- Docker compose, CI (Go, web, e2e), Cloud Run script (`deploy/cloudrun.sh`), README and 19 decision records.
+
+Open: deploy to Cloud Run (needs `gcloud` and the developer's Google account); check ISS passes by hand against a public site; the developer needs to study the code before technical interviews (HR interview on 2026-12-14 first).
