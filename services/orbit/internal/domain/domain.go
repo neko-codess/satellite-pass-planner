@@ -47,3 +47,55 @@ type TimeWindow struct {
 	Start time.Time
 	End   time.Time
 }
+
+// Vec3 is a 3D vector in km (positions) or km/s (velocities).
+type Vec3 struct{ X, Y, Z float64 }
+
+// TrackPoint is one sample of a ground track.
+type TrackPoint struct {
+	Time time.Time
+	Geodetic
+}
+
+// Track is the ground track of one satellite over a window.
+type Track struct {
+	Satellite string
+	Points    []TrackPoint
+}
+
+// Pass is one contact between a satellite and a ground station: the time
+// the satellite is above the station's minimum elevation.
+type Pass struct {
+	Satellite        string
+	StationID        string
+	AOS              time.Time // acquisition of signal: rises above the minimum
+	LOS              time.Time // loss of signal: drops below the minimum
+	MaxElevationTime time.Time
+	MaxElevationDeg  float64
+	ClippedStart     bool // already in progress at the window start (AOS is the window start)
+	ClippedEnd       bool // still in progress at the window end (LOS is the window end)
+}
+
+// LookSide is which side of the ground track a target is on, facing the
+// direction of travel.
+type LookSide string
+
+const (
+	LookLeft  LookSide = "left"
+	LookRight LookSide = "right"
+)
+
+// AccessWindow is a period when a satellite can image a target: the target
+// is above the horizon and inside the allowed off-nadir range.
+type AccessWindow struct {
+	Satellite      string
+	TargetID       string
+	Start          time.Time
+	End            time.Time
+	MinOffNadirDeg float64  // best (smallest) off-nadir angle in the window
+	BestTime       time.Time // when the smallest off-nadir angle happens
+	LookSide       LookSide // at BestTime
+	Ascending      bool     // moving north at BestTime
+	ClippedStart   bool
+	ClippedEnd     bool
+}
